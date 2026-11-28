@@ -253,10 +253,10 @@
   },
   "morpheapp/morphe-patches": {
     "dev": {
-      "com.google.android.apps.youtube.music": "3f331453e6f0b2c0716d2eac3b6c3fae",
-      "com.google.android.youtube": "961ed817615119b9b001c0f826e8a26b",
-      "com.reddit.frontpage": "955a76ab0f394bd5e89d49827b848df2",
-      "shared": "58df5d245537f1d095baa02c0731440a"
+      "com.google.android.apps.youtube.music": "d1dfbcb0be2024b8c869846b1fc52c49",
+      "com.google.android.youtube": "5b1dfbc181159acb15bd0903e8423297",
+      "com.reddit.frontpage": "7455b1d12b5b3843421784abe1700509",
+      "shared": "cda4a28daf389fcf9c2a265a0011c814"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "c4de07e4543ea677ccf7c3ea889c9b61",
@@ -297,7 +297,7 @@
   },
   "rookieenough/de-vanced": {
     "dev": {
-      "com.google.android.apps.photos": "63b1209d4e165ee57de3dfe54644cdbc",
+      "com.google.android.apps.photos": "24c527e3c3e04ff6e338944f2edadac9",
       "shared": "30500b6db4f67c18bdb86c102c75eaf3"
     },
     "stable": {

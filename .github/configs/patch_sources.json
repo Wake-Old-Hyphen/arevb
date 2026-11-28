@@ -8,10 +8,10 @@
   "devanced": {
     "repo": "RookieEnough/De-Vanced",
     "stable": "v1.6.4",
-    "prerelease": "v1.6.4-dev.2",
+    "prerelease": "v1.6.5-dev.1",
     "blocked": false,
     "stable_date": "2026-11-04T16:34:58Z",
-    "pre_date": "2026-11-04T16:28:08Z"
+    "pre_date": "2026-11-28T13:57:17Z"
   },
   "anddea": {
     "repo": "anddea/revanced-patches",
@@ -24,10 +24,10 @@
   "morphe": {
     "repo": "MorpheApp/morphe-patches",
     "stable": "v2.4.0",
-    "prerelease": "v2.5.0-dev.2",
+    "prerelease": "v2.5.0-dev.3",
     "blocked": false,
     "stable_date": "2026-11-26T08:15:22Z",
-    "pre_date": "2026-11-27T12:31:01Z"
+    "pre_date": "2026-11-28T08:30:19Z"
   },
   "piko": {
     "repo": "crimera/piko",
@@ -233,8 +233,8 @@
     "repo": "hxreborn/morphe-patches",
     "stable": "v1.89.0",
     "stable_date": "2026-11-27T00:23:38Z",
-    "prerelease": "v1.90.0-dev.1",
-    "pre_date": "2026-11-27T18:54:51Z",
+    "prerelease": "v1.90.0-dev.2",
+    "pre_date": "2026-11-28T12:48:10Z",
     "blocked": false
   },
   "kiraio": {
