@@ -8,5 +8,8 @@ google-photos-morphe (arm-v7a): 8.2.1.1030128190
 [GitHub](https://github.com/nullcpy/rvb) | [Group](https://t.me/rvb27) | [Donate](https://fahim-ahmed05.github.io/donate) | [Website](https://nullcpy.github.io)
   
 CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
-Patches: RookieEnough/patches-1.6.5.mpp  
-[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.5)  
+Patches: hxreborn/patches-1.91.0.mpp  
+[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.91.0)
+
+Patches: RookieEnough/patches-1.6.6.mpp  
+[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6)  
