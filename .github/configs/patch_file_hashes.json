@@ -85,8 +85,8 @@
   },
   "crimera/piko": {
     "dev": {
-      "com.instagram.android": "b411d6d004de490fc51bdbf92d2ab2d6",
-      "com.twitter.android": "321bd110b16a8d1f2da94e0e71866d67",
+      "com.instagram.android": "bee9beb90d9aa1b0d8e0f4c08eb1580b",
+      "com.twitter.android": "46dd6205e533a54b186c660635e1997e",
       "shared": "c01db3a472f6fb27f437ac8d68f14db5"
     },
     "stable": {
@@ -253,10 +253,10 @@
   },
   "morpheapp/morphe-patches": {
     "dev": {
-      "com.google.android.apps.youtube.music": "d1dfbcb0be2024b8c869846b1fc52c49",
-      "com.google.android.youtube": "5b1dfbc181159acb15bd0903e8423297",
-      "com.reddit.frontpage": "7455b1d12b5b3843421784abe1700509",
-      "shared": "cda4a28daf389fcf9c2a265a0011c814"
+      "com.google.android.apps.youtube.music": "6bcafabb55edf9730b27b779a4aa3530",
+      "com.google.android.youtube": "3cfad92f0d1a42cc802976c134b33c0d",
+      "com.reddit.frontpage": "9b087ed7603a17b5265c0c3211b47a27",
+      "shared": "784bc21b8ca9b40b19b4d5f97194a341"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "c4de07e4543ea677ccf7c3ea889c9b61",
@@ -302,7 +302,7 @@
     },
     "stable": {
       "com.adobe.psmobile": "3af93b0a4351fdd6a628f0e7db64d1fe",
-      "com.google.android.apps.photos": "63b1209d4e165ee57de3dfe54644cdbc",
+      "com.google.android.apps.photos": "24c527e3c3e04ff6e338944f2edadac9",
       "com.google.android.apps.recorder": "21e3d5c8609d3599be4457fa6006cc60",
       "com.microblink.photomath": "896ec12a4703bf5ae14a7750fa88a292",
       "com.microsoft.lens": "ea8a30734794405eb1deb4e826af3062",
