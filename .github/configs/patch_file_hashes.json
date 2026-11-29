@@ -185,9 +185,9 @@
   "hxreborn/morphe-patches": {
     "dev": {},
     "stable": {
-      "ch.protonmail.android": "d0afeec887aab96612ca98028cae5e66",
-      "com.michaldrabik.showly2": "277a3575268a9f2777240fe803fc4bb6",
-      "shared": "ea401e7c168367af4cdf7a15cd74b85a"
+      "ch.protonmail.android": "0c4cc3bdb40a655a8e1b6ea15671d9d4",
+      "com.michaldrabik.showly2": "e3b2befeb58a8d9facac75338c920340",
+      "shared": "0038ae3c4720f660c875a902047951f1"
     }
   },
   "icysymmetra/tiktok-patches-for-morphe": {
@@ -297,12 +297,12 @@
   },
   "rookieenough/de-vanced": {
     "dev": {
-      "com.google.android.apps.photos": "24c527e3c3e04ff6e338944f2edadac9",
+      "com.google.android.apps.photos": "c474bde9d57c2236e05e7a93221c6ea3",
       "shared": "30500b6db4f67c18bdb86c102c75eaf3"
     },
     "stable": {
       "com.adobe.psmobile": "3af93b0a4351fdd6a628f0e7db64d1fe",
-      "com.google.android.apps.photos": "24c527e3c3e04ff6e338944f2edadac9",
+      "com.google.android.apps.photos": "c474bde9d57c2236e05e7a93221c6ea3",
       "com.google.android.apps.recorder": "21e3d5c8609d3599be4457fa6006cc60",
       "com.microblink.photomath": "896ec12a4703bf5ae14a7750fa88a292",
       "com.microsoft.lens": "ea8a30734794405eb1deb4e826af3062",
