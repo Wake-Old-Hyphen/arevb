@@ -17,6 +17,6 @@ reddit-morphe (arm-v7a): 2026.40.0
 
 [GitHub](https://github.com/nullcpy/rvb) | [Group](https://t.me/rvb27) | [Donate](https://fahim-ahmed05.github.io/donate) | [Website](https://nullcpy.github.io)
   
-CLI: MorpheApp/morphe-desktop-2.5.0-all.jar  
-Patches: MorpheApp/patches-2.5.0-dev.8.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.8)  
+CLI: MorpheApp/morphe-desktop-2.6.1-all.jar  
+Patches: MorpheApp/patches-2.5.0-dev.9.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.9)  
