@@ -4,7 +4,7 @@
     "stable": {
       "com.amazon.amazonvideo.livingroom": "81440eb78f2e6e9ffe7f3f034163557b",
       "com.disney.disneyplus": "4ba5a3cd364db671e4c6ece7feb0df9b",
-      "com.netflix.ninja": "3c804361096d90eff48bb13cd23d7762",
+      "com.netflix.ninja": "e1649ccf15e214224a23a5519304b8a5",
       "com.peacocktv.peacockandroid": "acac5ec0210ac75ae77b93c38f4a37d3",
       "com.tubitv": "4b847b918a76f03cf1bd13c0c87cfedb",
       "com.univision.prendetv": "709c9f7d3dce9242c350c8fa37599181",
@@ -185,9 +185,9 @@
   "hxreborn/morphe-patches": {
     "dev": {},
     "stable": {
-      "ch.protonmail.android": "05299c2713a71e78e31fb60b5f6b5af3",
-      "com.michaldrabik.showly2": "6c00937e958525158da797a2e69bff6e",
-      "shared": "904f38937fa78e70319da29da1af098e"
+      "ch.protonmail.android": "8ed5df3eabdbf21781cee16bbaded517",
+      "com.michaldrabik.showly2": "1aedb714de1200644d412faa9029d019",
+      "shared": "5573c8a803b7fffb91c4087e2a8442fb"
     }
   },
   "icysymmetra/tiktok-patches-for-morphe": {
@@ -253,10 +253,10 @@
   },
   "morpheapp/morphe-patches": {
     "dev": {
-      "com.google.android.apps.youtube.music": "fed8c8eb013f4afa918997957f23f224",
-      "com.google.android.youtube": "99bad0db1eadcaee1dd2de9a96266b70",
-      "com.reddit.frontpage": "83a23d1b19f285dcce8ec6d26d27ef5f",
-      "shared": "f5b13fde5d6f6c915b9ba3e9c2bac414"
+      "com.google.android.apps.youtube.music": "7d92af783e58525e54f253230f40cdde",
+      "com.google.android.youtube": "442a24491c93d054aefe5f533dfcb214",
+      "com.reddit.frontpage": "5996e0481df98b786dd9dd247ed2592d",
+      "shared": "705c69fb7cdb6d5b3bd0720581b4a6ff"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "c4de07e4543ea677ccf7c3ea889c9b61",
