@@ -1,5 +1,5 @@
-google-photos-morphe (arm64-v8a): 8.3.0.1035852144  
-google-photos-morphe (arm-v7a): 8.3.0.1035852144  
+trakt-morphe (arm64-v8a): 3.19.0  
+trakt-morphe (arm-v7a): 3.19.0  
 
 **Notes:**  
 • Install [MicroG-RE](https://github.com/MorpheApp/MicroG-RE/releases/latest) or [MicroG](https://github.com/ReVanced/GmsCore/releases/latest), required for Google APKs.  
@@ -8,5 +8,5 @@ google-photos-morphe (arm-v7a): 8.3.0.1035852144
 [GitHub](https://github.com/nullcpy/rvb) | [Group](https://t.me/rvb27) | [Donate](https://fahim-ahmed05.github.io/donate) | [Website](https://nullcpy.github.io)
   
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: RookieEnough/patches-1.6.6.mpp  
-[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6)  
+Patches: IMXEren/patches-2.0.0.mpp  
+[Changelog](https://gitlab.com/IMXEren/mix-patches/-/releases/v2.0.0)  
