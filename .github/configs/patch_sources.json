@@ -24,10 +24,10 @@
   "morphe": {
     "repo": "MorpheApp/morphe-patches",
     "stable": "v2.5.0",
-    "prerelease": "v2.6.0-dev.4",
+    "prerelease": "v2.6.0-dev.5",
     "blocked": false,
     "stable_date": "2026-12-04T08:52:51Z",
-    "pre_date": "2026-12-07T11:15:58Z"
+    "pre_date": "2026-12-08T09:26:22Z"
   },
   "piko": {
     "repo": "crimera/piko",
@@ -166,10 +166,10 @@
   },
   "androidtv": {
     "repo": "ajstrick81/morphe-androidtv-patches",
-    "stable": "v1.63.0",
+    "stable": "v1.63.1",
     "prerelease": "pv-v15-fix-260",
     "blocked": false,
-    "stable_date": "2026-12-03T17:28:02Z",
+    "stable_date": "2026-12-08T03:10:37Z",
     "pre_date": "2026-10-25T23:57:43Z"
   },
   "revenge": {
