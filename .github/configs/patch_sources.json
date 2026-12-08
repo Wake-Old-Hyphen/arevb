@@ -24,10 +24,10 @@
   "morphe": {
     "repo": "MorpheApp/morphe-patches",
     "stable": "v2.5.0",
-    "prerelease": "v2.6.0-dev.5",
+    "prerelease": "v2.6.0-dev.6",
     "blocked": false,
     "stable_date": "2026-12-04T08:52:51Z",
-    "pre_date": "2026-12-08T09:26:22Z"
+    "pre_date": "2026-12-08T12:10:30Z"
   },
   "piko": {
     "repo": "crimera/piko",
@@ -192,10 +192,10 @@
     "repo": "IMXEren/mix-patches",
     "host": "gitlab",
     "stable": "v2.0.0",
-    "prerelease": "v2.0.1-dev.3",
+    "prerelease": "v2.1.0-dev.2",
     "blocked": false,
     "stable_date": "2026-12-05T09:26:29.605Z",
-    "pre_date": "2026-12-07T07:09:39.977Z"
+    "pre_date": "2026-12-08T17:13:41.575Z"
   },
   "quantavil": {
     "repo": "quantavil/edge-morphe-patches",
@@ -231,10 +231,10 @@
   },
   "hxreborn": {
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.99.0",
-    "stable_date": "2026-12-07T10:00:17Z",
-    "prerelease": "v1.100.0-dev.2",
-    "pre_date": "2026-12-07T21:31:44Z",
+    "stable": "v1.100.0",
+    "stable_date": "2026-12-08T14:18:42Z",
+    "prerelease": "v1.101.0-dev.1",
+    "pre_date": "2026-12-08T21:22:00Z",
     "blocked": false
   },
   "kiraio": {
