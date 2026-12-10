@@ -4,7 +4,7 @@
     "stable": {
       "com.amazon.amazonvideo.livingroom": "81440eb78f2e6e9ffe7f3f034163557b",
       "com.disney.disneyplus": "4ba5a3cd364db671e4c6ece7feb0df9b",
-      "com.netflix.ninja": "e1649ccf15e214224a23a5519304b8a5",
+      "com.netflix.ninja": "700e41357082924da5dd3f14bc8523d8",
       "com.peacocktv.peacockandroid": "acac5ec0210ac75ae77b93c38f4a37d3",
       "com.tubitv": "4b847b918a76f03cf1bd13c0c87cfedb",
       "com.univision.prendetv": "709c9f7d3dce9242c350c8fa37599181",
@@ -185,9 +185,9 @@
   "hxreborn/morphe-patches": {
     "dev": {},
     "stable": {
-      "ch.protonmail.android": "d5414dadf4aee56469ac11a7a760355d",
-      "com.michaldrabik.showly2": "2e5e2024dccf4d508f88d14b7cf42cdb",
-      "shared": "392c4ec5cbb53d0aa858116d02ecf88c"
+      "ch.protonmail.android": "ff52f2e451075b61868254658362fdd4",
+      "com.michaldrabik.showly2": "a69128b4df0872fac1490b2a66a858c3",
+      "shared": "fc620ec73463a56f48d83a23b076777d"
     }
   },
   "icysymmetra/tiktok-patches-for-morphe": {
@@ -213,8 +213,8 @@
   },
   "jasonwu1994/gboard-patches": {
     "dev": {
-      "com.google.android.inputmethod.latin": "b823717f4cfe86685045d20fbd8c3a6b",
-      "shared": "816cbb9ca46b42ef3d123669f0a3d32d"
+      "com.google.android.inputmethod.latin": "a3507ff266c31f68143c38e5965c6e85",
+      "shared": "4ae26761dca767eb4d1f70ff81df12fd"
     },
     "stable": {
       "com.google.android.inputmethod.latin": "51959ded39bc0a97326c15fb185c977d",
@@ -253,10 +253,10 @@
   },
   "morpheapp/morphe-patches": {
     "dev": {
-      "com.google.android.apps.youtube.music": "b682d20da5827bb02e30f545c9b467f3",
-      "com.google.android.youtube": "99a8b546f636626203561b2729bc428b",
-      "com.reddit.frontpage": "fa6b10175615a279e600e31b07703a69",
-      "shared": "9efbbacb07081fee73dff3ad485a7d9e"
+      "com.google.android.apps.youtube.music": "b9decafaa6f89cc31b38de221da9f4dc",
+      "com.google.android.youtube": "5eafd84a6160a2f5c98e5aa2f05c601c",
+      "com.reddit.frontpage": "fe100f74ac8564d8b7c0b51692544078",
+      "shared": "b08f4fb8f68e3f91339c3e9936ee6c4a"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "49a817d732fa7186b9aae7335a91c857",
