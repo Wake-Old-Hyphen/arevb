@@ -9,7 +9,7 @@
       "com.tubitv": "4b847b918a76f03cf1bd13c0c87cfedb",
       "com.univision.prendetv": "709c9f7d3dce9242c350c8fa37599181",
       "com.wbd.hbomax": "a867c12ba2eefc76604c74d03a4f4fd4",
-      "shared": "05d0931649164756dba547d20af92682",
+      "shared": "456fbd549f940df38d876a218d69dffb",
       "tv.pluto.android": "87d66945da8e7220be9b7d0f0061ef24"
     }
   },
@@ -185,9 +185,9 @@
   "hxreborn/morphe-patches": {
     "dev": {},
     "stable": {
-      "ch.protonmail.android": "56a3413984ce788bab188ef1e95a8042",
-      "com.michaldrabik.showly2": "151da06419b1b80de536f4af0fbd92ca",
-      "shared": "9f7dd6a6ef5e6fdb9315d504f261e4ab"
+      "ch.protonmail.android": "d5414dadf4aee56469ac11a7a760355d",
+      "com.michaldrabik.showly2": "2e5e2024dccf4d508f88d14b7cf42cdb",
+      "shared": "392c4ec5cbb53d0aa858116d02ecf88c"
     }
   },
   "icysymmetra/tiktok-patches-for-morphe": {
