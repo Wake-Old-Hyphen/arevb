@@ -24,10 +24,10 @@
   "morphe": {
     "repo": "MorpheApp/morphe-patches",
     "stable": "v2.5.0",
-    "prerelease": "v2.6.0-dev.9",
+    "prerelease": "v2.6.0-dev.10",
     "blocked": false,
     "stable_date": "2026-12-04T08:52:51Z",
-    "pre_date": "2026-12-10T10:55:09Z"
+    "pre_date": "2026-12-11T10:13:36Z"
   },
   "piko": {
     "repo": "crimera/piko",
@@ -207,16 +207,16 @@
   },
   "kondratjev": {
     "repo": "kondratjev/morphe-patches",
-    "stable": "v1.29.3",
-    "stable_date": "2026-11-26T09:53:36Z",
+    "stable": "v1.30.0",
+    "stable_date": "2026-12-10T20:33:34Z",
     "prerelease": "v1.30.0-dev.1",
     "pre_date": "2026-12-10T19:40:30Z",
     "blocked": false
   },
   "gboard": {
     "repo": "jasonwu1994/Gboard-patches",
-    "stable": "v5.0.0",
-    "stable_date": "2026-12-09T04:00:01Z",
+    "stable": "v5.0.1",
+    "stable_date": "2026-12-11T02:00:33Z",
     "prerelease": "v5.0.1-dev.1",
     "pre_date": "2026-12-10T09:08:44Z",
     "blocked": false
@@ -233,8 +233,8 @@
     "repo": "hxreborn/morphe-patches",
     "stable": "v1.102.0",
     "stable_date": "2026-12-10T16:23:34Z",
-    "prerelease": "v1.103.0-dev.1",
-    "pre_date": "2026-12-10T16:29:52Z",
+    "prerelease": "v1.103.0-dev.3",
+    "pre_date": "2026-12-11T00:04:49Z",
     "blocked": false
   },
   "kiraio": {

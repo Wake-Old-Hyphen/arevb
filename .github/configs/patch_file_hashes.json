@@ -217,8 +217,8 @@
       "shared": "4ae26761dca767eb4d1f70ff81df12fd"
     },
     "stable": {
-      "com.google.android.inputmethod.latin": "51959ded39bc0a97326c15fb185c977d",
-      "shared": "eee981bc3a64be4cd8b5abfde72c53c6"
+      "com.google.android.inputmethod.latin": "15c150d71008aca206e206963321c927",
+      "shared": "46c44b08086b0b8bb76b182963dc69b9"
     }
   },
   "jkennethcarino/adobo": {
@@ -239,8 +239,8 @@
   "kondratjev/morphe-patches": {
     "dev": {},
     "stable": {
-      "com.fatsecret.android": "6ba7f7963e19d692c45891bb74f1f48f",
-      "com.soundcloud.android": "838bacba1749fd0a0586d8202441e916",
+      "com.fatsecret.android": "17a1ec01188771da405effd248160df7",
+      "com.soundcloud.android": "18fa8ae3d83872c0c3eb02c7fedcb05a",
       "shared": "eeeba4a4264fe2fcc53a5bbcaa76733b"
     }
   },
@@ -253,10 +253,10 @@
   },
   "morpheapp/morphe-patches": {
     "dev": {
-      "com.google.android.apps.youtube.music": "b9decafaa6f89cc31b38de221da9f4dc",
-      "com.google.android.youtube": "5eafd84a6160a2f5c98e5aa2f05c601c",
-      "com.reddit.frontpage": "fe100f74ac8564d8b7c0b51692544078",
-      "shared": "b08f4fb8f68e3f91339c3e9936ee6c4a"
+      "com.google.android.apps.youtube.music": "cd1d9a8d6dc5e16bd1c1f887ed0efa22",
+      "com.google.android.youtube": "21f592701883e8d0680d04fb5b1f18f6",
+      "com.reddit.frontpage": "a2e7cad1f3866b7867c639b098b0c964",
+      "shared": "79d27a57de321d43a9d3baceffaa6dae"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "49a817d732fa7186b9aae7335a91c857",
