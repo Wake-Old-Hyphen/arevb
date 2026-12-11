@@ -1,4 +1,13 @@
-netflix-morphe-androidtv (arm-v7a): 13.0.1build25028  
+youtube-morphe (arm64-v8a): 21.35.448  
+youtube-morphe (arm-v7a): 21.35.448  
+youtube-music-morphe (arm64-v8a): 9.35.54  
+youtube-music-morphe (arm-v7a): 9.35.54  
+youtube-morphe-exp (arm64-v8a): 21.49.127-SECONDARY  
+youtube-morphe-exp (arm-v7a): 21.49.127-SECONDARY  
+youtube-music-morphe-exp (arm64-v8a): 9.49.53  
+youtube-music-morphe-exp (arm-v7a): 9.49.53  
+reddit-morphe-exp (arm64-v8a): 2026.50.0  
+reddit-morphe-exp (arm-v7a): 2026.50.0  
 
 **Notes:**  
 • Install [MicroG-RE](https://github.com/MorpheApp/MicroG-RE/releases/latest) or [MicroG](https://github.com/ReVanced/GmsCore/releases/latest), required for Google APKs.  
@@ -7,8 +16,5 @@ netflix-morphe-androidtv (arm-v7a): 13.0.1build25028
 [GitHub](https://github.com/nullcpy/rvb) | [Group](https://t.me/rvb27) | [Donate](https://fahim-ahmed05.github.io/donate) | [Website](https://nullcpy.github.io)
   
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: ajstrick81/patches-1.63.3.mpp  
-[Changelog](https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.63.3)
-
-Patches: hxreborn/patches-1.102.0.mpp  
-[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.102.0)  
+Patches: MorpheApp/patches-2.6.0-dev.10.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.10)  
