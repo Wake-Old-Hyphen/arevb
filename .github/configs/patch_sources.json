@@ -32,10 +32,10 @@
   "piko": {
     "repo": "crimera/piko",
     "stable": "v3.12.0",
-    "prerelease": "v3.12.0-dev.9",
+    "prerelease": "v3.13.0-dev.1",
     "blocked": false,
     "stable_date": "2026-12-06T15:00:52Z",
-    "pre_date": "2026-12-06T02:51:59Z"
+    "pre_date": "2026-12-12T02:10:50Z"
   },
   "hoodles": {
     "repo": "hoo-dles/morphe-patches",
@@ -166,10 +166,10 @@
   },
   "androidtv": {
     "repo": "ajstrick81/morphe-androidtv-patches",
-    "stable": "v1.63.3",
+    "stable": "v1.65.0",
     "prerelease": "pv-v15-fix-260",
     "blocked": false,
-    "stable_date": "2026-12-10T17:27:16Z",
+    "stable_date": "2026-12-12T03:25:17Z",
     "pre_date": "2026-10-25T23:57:43Z"
   },
   "revenge": {
@@ -192,10 +192,10 @@
     "repo": "IMXEren/mix-patches",
     "host": "gitlab",
     "stable": "v2.0.0",
-    "prerelease": "v2.1.0-dev.3",
+    "prerelease": "v2.1.0-dev.5",
     "blocked": false,
     "stable_date": "2026-12-05T09:26:29.605Z",
-    "pre_date": "2026-12-09T22:23:21.424Z"
+    "pre_date": "2026-12-11T15:53:38.663Z"
   },
   "quantavil": {
     "repo": "quantavil/edge-morphe-patches",
@@ -217,8 +217,8 @@
     "repo": "jasonwu1994/Gboard-patches",
     "stable": "v5.0.1",
     "stable_date": "2026-12-11T02:00:33Z",
-    "prerelease": "v5.0.1-dev.1",
-    "pre_date": "2026-12-10T09:08:44Z",
+    "prerelease": "v5.1.0-dev.1",
+    "pre_date": "2026-12-12T02:21:17Z",
     "blocked": false
   },
   "instafel": {
@@ -233,8 +233,8 @@
     "repo": "hxreborn/morphe-patches",
     "stable": "v1.102.0",
     "stable_date": "2026-12-10T16:23:34Z",
-    "prerelease": "v1.103.0-dev.3",
-    "pre_date": "2026-12-11T00:04:49Z",
+    "prerelease": "v1.103.0-dev.4",
+    "pre_date": "2026-12-12T00:03:17Z",
     "blocked": false
   },
   "kiraio": {
