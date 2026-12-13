@@ -24,10 +24,10 @@
   "morphe": {
     "repo": "MorpheApp/morphe-patches",
     "stable": "v2.5.0",
-    "prerelease": "v2.6.0-dev.10",
+    "prerelease": "v2.6.0-dev.11",
     "blocked": false,
     "stable_date": "2026-12-04T08:52:51Z",
-    "pre_date": "2026-12-11T10:13:36Z"
+    "pre_date": "2026-12-12T07:49:07Z"
   },
   "piko": {
     "repo": "crimera/piko",
@@ -192,10 +192,10 @@
     "repo": "IMXEren/mix-patches",
     "host": "gitlab",
     "stable": "v2.0.0",
-    "prerelease": "v2.1.0-dev.5",
+    "prerelease": "v2.1.0-dev.6",
     "blocked": false,
     "stable_date": "2026-12-05T09:26:29.605Z",
-    "pre_date": "2026-12-11T15:53:38.663Z"
+    "pre_date": "2026-12-12T10:34:21.412Z"
   },
   "quantavil": {
     "repo": "quantavil/edge-morphe-patches",
@@ -217,8 +217,8 @@
     "repo": "jasonwu1994/Gboard-patches",
     "stable": "v5.0.1",
     "stable_date": "2026-12-11T02:00:33Z",
-    "prerelease": "v5.1.0-dev.1",
-    "pre_date": "2026-12-12T02:21:17Z",
+    "prerelease": "v5.1.0-dev.3",
+    "pre_date": "2026-12-12T23:43:33Z",
     "blocked": false
   },
   "instafel": {
@@ -231,10 +231,10 @@
   },
   "hxreborn": {
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.102.0",
-    "stable_date": "2026-12-10T16:23:34Z",
-    "prerelease": "v1.103.0-dev.4",
-    "pre_date": "2026-12-12T00:03:17Z",
+    "stable": "v1.103.0",
+    "stable_date": "2026-12-12T13:11:16Z",
+    "prerelease": "v1.104.0-dev.3",
+    "pre_date": "2026-12-12T23:34:21Z",
     "blocked": false
   },
   "kiraio": {
