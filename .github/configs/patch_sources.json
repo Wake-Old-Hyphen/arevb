@@ -24,10 +24,10 @@
   "morphe": {
     "repo": "MorpheApp/morphe-patches",
     "stable": "v2.5.0",
-    "prerelease": "v2.6.0-dev.11",
+    "prerelease": "v2.6.0-dev.13",
     "blocked": false,
     "stable_date": "2026-12-04T08:52:51Z",
-    "pre_date": "2026-12-12T07:49:07Z"
+    "pre_date": "2026-12-13T12:37:33Z"
   },
   "piko": {
     "repo": "crimera/piko",
@@ -134,10 +134,10 @@
   },
   "tiktok": {
     "repo": "icysymmetra/tiktok-patches-for-morphe",
-    "stable": "v0.10.0",
+    "stable": "v0.11.0",
     "prerelease": "v0.11.0-dev.7",
     "blocked": false,
-    "stable_date": "2026-11-11T21:26:37Z",
+    "stable_date": "2026-12-13T11:13:34Z",
     "pre_date": "2026-11-14T15:11:47Z"
   },
   "x-shim": {
@@ -166,10 +166,10 @@
   },
   "androidtv": {
     "repo": "ajstrick81/morphe-androidtv-patches",
-    "stable": "v1.65.0",
+    "stable": "v1.67.0",
     "prerelease": "pv-v15-fix-260",
     "blocked": false,
-    "stable_date": "2026-12-12T03:25:17Z",
+    "stable_date": "2026-12-13T04:27:51Z",
     "pre_date": "2026-10-25T23:57:43Z"
   },
   "revenge": {
@@ -231,10 +231,10 @@
   },
   "hxreborn": {
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.103.0",
-    "stable_date": "2026-12-12T13:11:16Z",
-    "prerelease": "v1.104.0-dev.3",
-    "pre_date": "2026-12-12T23:34:21Z",
+    "stable": "v1.104.0",
+    "stable_date": "2026-12-13T13:28:13Z",
+    "prerelease": "v1.104.0-dev.9",
+    "pre_date": "2026-12-13T12:11:32Z",
     "blocked": false
   },
   "kiraio": {

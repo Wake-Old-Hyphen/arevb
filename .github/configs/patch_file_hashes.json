@@ -2,14 +2,14 @@
   "ajstrick81/morphe-androidtv-patches": {
     "dev": {},
     "stable": {
-      "com.amazon.amazonvideo.livingroom": "44f8feb3f9d1aa1953dbf22e593aeb94",
+      "com.amazon.amazonvideo.livingroom": "f68058a53847db5aaa1d475f034641b2",
       "com.disney.disneyplus": "4ba5a3cd364db671e4c6ece7feb0df9b",
       "com.netflix.ninja": "700e41357082924da5dd3f14bc8523d8",
       "com.peacocktv.peacockandroid": "acac5ec0210ac75ae77b93c38f4a37d3",
       "com.tubitv": "4b847b918a76f03cf1bd13c0c87cfedb",
       "com.univision.prendetv": "709c9f7d3dce9242c350c8fa37599181",
       "com.wbd.hbomax": "a867c12ba2eefc76604c74d03a4f4fd4",
-      "shared": "d36db675a8435d37b3a6c3d5a527d0a7",
+      "shared": "ebaa18227cc146233122cd93df87171c",
       "tv.pluto.android": "87d66945da8e7220be9b7d0f0061ef24"
     }
   },
@@ -185,9 +185,9 @@
   "hxreborn/morphe-patches": {
     "dev": {},
     "stable": {
-      "ch.protonmail.android": "afea60ed90a087a5b50c53ab59cb0795",
-      "com.michaldrabik.showly2": "816789db1b8c32ec1eaebb09d61b19c0",
-      "shared": "0058c30688c2974e8f695777a8bfc653"
+      "ch.protonmail.android": "0b633ecead3a6075a7b67d36ad4da145",
+      "com.michaldrabik.showly2": "a0409b7c2319bd63be13f4329ee4977a",
+      "shared": "f0ae369e55521272e1eb628f26d6d678"
     }
   },
   "icysymmetra/tiktok-patches-for-morphe": {
@@ -196,8 +196,8 @@
       "shared": "ca88f5d913390c9f6a799bfe6f166e72"
     },
     "stable": {
-      "com.zhiliaoapp.musically": "072ccb653b3eac8c346f7686e2cbf001",
-      "shared": "999940beba9ae3e33368c32b0650a6d5"
+      "com.zhiliaoapp.musically": "e1e5e4648add22025e2174605f0ebe32",
+      "shared": "8753c4f95e4ef3b26b6fcc0560741816"
     }
   },
   "imxeren/mix-patches": {
@@ -253,10 +253,10 @@
   },
   "morpheapp/morphe-patches": {
     "dev": {
-      "com.google.android.apps.youtube.music": "fdf2d8dcd2c22d2e022f1352e7c363ee",
-      "com.google.android.youtube": "80f54234eb26a7f00ad5cb7434738b83",
-      "com.reddit.frontpage": "589eddcbe99806439d8ca6057b5c9641",
-      "shared": "d2af94a2650d05e75d3251fb0e90d645"
+      "com.google.android.apps.youtube.music": "9297edcb9b26ec36c4957e6422f3b977",
+      "com.google.android.youtube": "ec3228a2985fa17e7958982651305348",
+      "com.reddit.frontpage": "d1e3b5afc95a24070c42d50dca3c48c9",
+      "shared": "6ea5e42171dbffa5f85d911ceedf7594"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "49a817d732fa7186b9aae7335a91c857",
