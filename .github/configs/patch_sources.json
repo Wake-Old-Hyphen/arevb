@@ -32,10 +32,10 @@
   "piko": {
     "repo": "crimera/piko",
     "stable": "v3.12.0",
-    "prerelease": "v3.13.0-dev.1",
+    "prerelease": "v3.13.0-dev.2",
     "blocked": false,
     "stable_date": "2026-12-06T15:00:52Z",
-    "pre_date": "2026-12-12T02:10:50Z"
+    "pre_date": "2026-12-13T22:23:27Z"
   },
   "hoodles": {
     "repo": "hoo-dles/morphe-patches",
@@ -111,10 +111,10 @@
   },
   "meta": {
     "repo": "MeridianFresco/morphe-meta-patches",
-    "stable": "v1.0.0",
+    "stable": "v1.1.0",
     "prerelease": "",
     "blocked": false,
-    "stable_date": "2026-04-11T21:51:39Z",
+    "stable_date": "2026-12-13T19:43:03Z",
     "pre_date": ""
   },
   "pixel": {
@@ -166,10 +166,10 @@
   },
   "androidtv": {
     "repo": "ajstrick81/morphe-androidtv-patches",
-    "stable": "v1.67.0",
+    "stable": "v1.69.0",
     "prerelease": "pv-v15-fix-260",
     "blocked": false,
-    "stable_date": "2026-12-13T04:27:51Z",
+    "stable_date": "2026-12-13T23:56:51Z",
     "pre_date": "2026-10-25T23:57:43Z"
   },
   "revenge": {
@@ -207,16 +207,16 @@
   },
   "kondratjev": {
     "repo": "kondratjev/morphe-patches",
-    "stable": "v1.30.0",
-    "stable_date": "2026-12-10T20:33:34Z",
-    "prerelease": "v1.30.0-dev.1",
-    "pre_date": "2026-12-10T19:40:30Z",
+    "stable": "v1.30.1",
+    "stable_date": "2026-12-13T21:01:07Z",
+    "prerelease": "v1.30.1-dev.1",
+    "pre_date": "2026-12-13T18:09:38Z",
     "blocked": false
   },
   "gboard": {
     "repo": "jasonwu1994/Gboard-patches",
-    "stable": "v5.0.1",
-    "stable_date": "2026-12-11T02:00:33Z",
+    "stable": "v5.1.0",
+    "stable_date": "2026-12-13T23:07:22Z",
     "prerelease": "v5.1.0-dev.3",
     "pre_date": "2026-12-12T23:43:33Z",
     "blocked": false
@@ -233,8 +233,8 @@
     "repo": "hxreborn/morphe-patches",
     "stable": "v1.104.0",
     "stable_date": "2026-12-13T13:28:13Z",
-    "prerelease": "v1.104.0-dev.9",
-    "pre_date": "2026-12-13T12:11:32Z",
+    "prerelease": "v1.105.0-dev.2",
+    "pre_date": "2026-12-13T17:19:29Z",
     "blocked": false
   },
   "kiraio": {
