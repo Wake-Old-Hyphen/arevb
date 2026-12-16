@@ -9,7 +9,7 @@
       "com.tubitv": "4b847b918a76f03cf1bd13c0c87cfedb",
       "com.univision.prendetv": "709c9f7d3dce9242c350c8fa37599181",
       "com.wbd.hbomax": "a867c12ba2eefc76604c74d03a4f4fd4",
-      "shared": "1acd95ebd7c99ba06ca727e12f21c9f3",
+      "shared": "fe214d48b63c3c3ddd220035e5d1dfaa",
       "tv.pluto.android": "87d66945da8e7220be9b7d0f0061ef24"
     }
   },
@@ -260,10 +260,10 @@
   },
   "morpheapp/morphe-patches": {
     "dev": {
-      "com.google.android.apps.youtube.music": "6e487f29c426caecfecb7b0d0e1eff52",
-      "com.google.android.youtube": "fc52bb7cf1f3f39d90b4b486f9b36f0a",
-      "com.reddit.frontpage": "765131cf8a5b3d293ebfe68baadf6b3a",
-      "shared": "9495912ea39121dc153a9e7e21c7174d"
+      "com.google.android.apps.youtube.music": "2899ee93f073e09f0190fb9e391cfdf2",
+      "com.google.android.youtube": "a36a5d38bbad93e61553a0c7202c01e4",
+      "com.reddit.frontpage": "8d7b41c9c0a7c252747165fc4e9f6d49",
+      "shared": "89162ffcfd3a6a09ca6255b51d26e5fb"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "952385ddfce56aaddfac859cf80ca18a",

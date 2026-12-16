@@ -24,10 +24,10 @@
   "morphe": {
     "repo": "MorpheApp/morphe-patches",
     "stable": "v2.6.0",
-    "prerelease": "v2.6.1-dev.1",
+    "prerelease": "v2.7.0-dev.3",
     "blocked": false,
     "stable_date": "2026-12-14T09:40:44Z",
-    "pre_date": "2026-12-14T10:27:18Z"
+    "pre_date": "2026-12-15T19:51:35Z"
   },
   "piko": {
     "repo": "crimera/piko",
@@ -159,17 +159,17 @@
   "rushiranpise": {
     "repo": "rushiranpise/morphe-patches",
     "stable": "v1.23.1",
-    "prerelease": "v1.23.1-dev.1",
+    "prerelease": "v1.24.0-dev.1",
     "blocked": false,
     "stable_date": "2026-10-28T18:16:06Z",
-    "pre_date": "2026-10-25T13:21:08Z"
+    "pre_date": "2026-12-15T18:33:54Z"
   },
   "androidtv": {
     "repo": "ajstrick81/morphe-androidtv-patches",
-    "stable": "v1.69.0",
+    "stable": "v1.69.1",
     "prerelease": "pv-v15-fix-260",
     "blocked": false,
-    "stable_date": "2026-12-13T23:56:51Z",
+    "stable_date": "2026-12-16T02:47:13Z",
     "pre_date": "2026-10-25T23:57:43Z"
   },
   "revenge": {
@@ -192,10 +192,10 @@
     "repo": "IMXEren/mix-patches",
     "host": "gitlab",
     "stable": "v2.0.0",
-    "prerelease": "v2.1.0-dev.6",
+    "prerelease": "v2.1.0-dev.7",
     "blocked": false,
     "stable_date": "2026-12-05T09:26:29.605Z",
-    "pre_date": "2026-12-12T10:34:21.412Z"
+    "pre_date": "2026-12-15T11:33:14.854Z"
   },
   "quantavil": {
     "repo": "quantavil/edge-morphe-patches",
@@ -233,8 +233,8 @@
     "repo": "hxreborn/morphe-patches",
     "stable": "v1.105.0",
     "stable_date": "2026-12-15T00:06:56Z",
-    "prerelease": "v1.105.0-dev.7",
-    "pre_date": "2026-12-14T16:19:28Z",
+    "prerelease": "v1.106.0-dev.4",
+    "pre_date": "2026-12-15T19:39:01Z",
     "blocked": false
   },
   "kiraio": {
