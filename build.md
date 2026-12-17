@@ -1,7 +1,15 @@
-twitch-morphe (arm64-v8a): 30.7.2  
-twitch-morphe (arm-v7a): 30.7.2  
-tumblr-morphe (arm64-v8a): 45.8.0.110  
-tumblr-morphe (arm-v7a): 45.8.0.110  
+youtube-morphe (arm64-v8a): 21.35.448  
+youtube-morphe (arm-v7a): 21.35.448  
+youtube-music-morphe (arm64-v8a): 9.35.54  
+youtube-music-morphe (arm-v7a): 9.35.54  
+youtube-morphe-exp (arm64-v8a): 21.50.522  
+youtube-morphe-exp (arm-v7a): 21.50.522  
+youtube-music-morphe-exp (arm64-v8a): 9.50.51  
+youtube-music-morphe-exp (arm-v7a): 9.50.51  
+reddit-morphe-exp (arm64-v8a): 2026.50.0  
+reddit-morphe-exp (arm-v7a): 2026.50.0  
+reddit-morphe (arm64-v8a): 2026.40.0  
+reddit-morphe (arm-v7a): 2026.40.0  
 
 **Notes:**  
 • Install [MicroG-RE](https://github.com/MorpheApp/MicroG-RE/releases/latest) or [MicroG](https://github.com/ReVanced/GmsCore/releases/latest), required for Google APKs.  
@@ -10,5 +18,5 @@ tumblr-morphe (arm-v7a): 45.8.0.110
 [GitHub](https://github.com/nullcpy/rvb) | [Group](https://t.me/rvb27) | [Donate](https://fahim-ahmed05.github.io/donate) | [Website](https://nullcpy.github.io)
   
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: arandomhooman/patches-1.54.0.mpp  
-[Changelog](https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.54.0)  
+Patches: MorpheApp/patches-2.7.0-dev.5.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.5)  
