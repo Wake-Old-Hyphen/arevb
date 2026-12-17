@@ -1,6 +1,7 @@
-hola-vpn-morphe (arm64-v8a): AARCH64_1.248.400  
-google-photos-morphe-alt (arm64-v8a): 7.98.0.1007591100  
-google-photos-morphe-alt (arm-v7a): 7.98.0.1007591100  
+twitch-morphe (arm64-v8a): 30.7.2  
+twitch-morphe (arm-v7a): 30.7.2  
+tumblr-morphe (arm64-v8a): 45.8.0.110  
+tumblr-morphe (arm-v7a): 45.8.0.110  
 
 **Notes:**  
 • Install [MicroG-RE](https://github.com/MorpheApp/MicroG-RE/releases/latest) or [MicroG](https://github.com/ReVanced/GmsCore/releases/latest), required for Google APKs.  
@@ -9,5 +10,5 @@ google-photos-morphe-alt (arm-v7a): 7.98.0.1007591100
 [GitHub](https://github.com/nullcpy/rvb) | [Group](https://t.me/rvb27) | [Donate](https://fahim-ahmed05.github.io/donate) | [Website](https://nullcpy.github.io)
   
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: rushiranpise/patches-1.24.0.mpp  
-[Changelog](https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0)  
+Patches: arandomhooman/patches-1.54.0.mpp  
+[Changelog](https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.54.0)  
