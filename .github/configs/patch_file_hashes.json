@@ -260,10 +260,10 @@
   },
   "morpheapp/morphe-patches": {
     "dev": {
-      "com.google.android.apps.youtube.music": "c0b9ac8104b5df3972a0cae6c07f1463",
-      "com.google.android.youtube": "8cf8b94adecef38cc5cabd438ecd28d2",
-      "com.reddit.frontpage": "1c091bc456f778256cba7882fe3a134b",
-      "shared": "88dcc3be0f5c404172eb88f796e4037c"
+      "com.google.android.apps.youtube.music": "2d8827a27d611410e8c53f6bd98ca2a0",
+      "com.google.android.youtube": "483b0db9f1af6532ca5f85dcfc04f1a0",
+      "com.reddit.frontpage": "87d4dceac7fb6f642a5dfd2a22d8eebf",
+      "shared": "e7b6d7c7be8d4ac89cfb93f671634dbd"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "952385ddfce56aaddfac859cf80ca18a",
