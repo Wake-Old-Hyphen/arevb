@@ -4,7 +4,7 @@
     "stable": {
       "com.amazon.amazonvideo.livingroom": "f68058a53847db5aaa1d475f034641b2",
       "com.disney.disneyplus": "4ba5a3cd364db671e4c6ece7feb0df9b",
-      "com.netflix.ninja": "d3a2b8c805188e670a2ad787aff5d3f9",
+      "com.netflix.ninja": "fb5d34dbf1d1950e69a917ecc1353961",
       "com.peacocktv.peacockandroid": "4b451f61f738eda08d74af9c644eadf3",
       "com.tubitv": "a17cdb2a8273cad9f861442b9c4e18c1",
       "com.univision.prendetv": "709c9f7d3dce9242c350c8fa37599181",
@@ -85,9 +85,9 @@
   },
   "crimera/piko": {
     "dev": {
-      "com.instagram.android": "557560d84ed0a2b0d759730303fd4998",
-      "com.twitter.android": "f0d061e323be7b5cbfbde53c89d16df4",
-      "shared": "795b7c0710ad458331fdce3b8dee673d"
+      "com.instagram.android": "8c4a15f2f74dcf99ed7ad149157210cb",
+      "com.twitter.android": "c7c31a42bf11454dfa9738341d9bf135",
+      "shared": "8623b6edac2edd15d6b9ef6e6f10b733"
     },
     "stable": {
       "com.instagram.android": "ccb19d971da0e3be6213da3eb2d8c0de",
