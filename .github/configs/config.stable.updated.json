@@ -56,7 +56,7 @@
     "github-dlurl": "https://github.com/nullcpy/apks/releases/tag/com.wbd.hbomax"
   },
   "peacock-morphe-androidtv": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.peacocktv.peacockandroid",
     "app-name": "peacock",
     "rv-brand": "morphe-androidtv",
@@ -70,7 +70,7 @@
     "github-dlurl": "https://github.com/nullcpy/apks/releases/tag/com.peacocktv.peacockandroid"
   },
   "tubi-morphe-androidtv": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.tubitv",
     "app-name": "tubi",
     "rv-brand": "morphe-androidtv",
@@ -110,7 +110,7 @@
     "github-dlurl": "https://github.com/nullcpy/apks/releases/tag/tv.pluto.android"
   },
   "netflix-morphe-androidtv": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.netflix.ninja",
     "app-name": "netflix",
     "rv-brand": "morphe-androidtv",
@@ -126,7 +126,7 @@
     "github-dlurl": "https://github.com/nullcpy/apks/releases/tag/com.netflix.ninja"
   },
   "youtube-anddea-nord": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "youtube",
     "patch-folder": "youtube",
@@ -144,7 +144,7 @@
     "github-dlurl": "https://github.com/nullcpy/apks/releases/tag/com.google.android.youtube"
   },
   "youtube-music-anddea-nord": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "youtube-music",
     "patch-folder": "music",
@@ -161,7 +161,7 @@
     "github-dlurl": "https://github.com/nullcpy/apks/releases/tag/com.google.android.apps.youtube.music"
   },
   "youtube-anddea-mocha": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "youtube",
     "patch-folder": "youtube",
@@ -179,7 +179,7 @@
     "github-dlurl": "https://github.com/nullcpy/apks/releases/tag/com.google.android.youtube"
   },
   "youtube-music-anddea-mocha": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "youtube-music",
     "patch-folder": "music",
@@ -252,7 +252,7 @@
     "github-dlurl": "https://github.com/nullcpy/apks/releases/tag/com.instagram.android"
   },
   "automate-morphe": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.llamalab.automate",
     "app-name": "automate",
     "rv-brand": "morphe",
@@ -266,7 +266,7 @@
     "github-dlurl": "https://github.com/nullcpy/apks/releases/tag/com.llamalab.automate"
   },
   "speedtest-morphe": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "org.zwanoo.android.speedtest",
     "app-name": "speedtest",
     "rv-brand": "morphe",
@@ -280,7 +280,7 @@
     "github-dlurl": "https://github.com/nullcpy/apks/releases/tag/org.zwanoo.android.speedtest"
   },
   "autosync-morphe": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.ttxapps.autosync",
     "app-name": "autosync",
     "rv-brand": "morphe",
@@ -294,7 +294,7 @@
     "github-dlurl": "https://github.com/nullcpy/apks/releases/tag/com.ttxapps.autosync"
   },
   "inshorts-morphe": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.camerasideas.instashot",
     "app-name": "inshorts",
     "rv-brand": "morphe",
@@ -308,7 +308,7 @@
     "github-dlurl": "https://github.com/nullcpy/apks/releases/tag/com.camerasideas.instashot"
   },
   "vpnify-morphe": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.vpn.free.hotspot.secure.vpnify",
     "app-name": "vpnify",
     "rv-brand": "morphe",
@@ -322,7 +322,7 @@
     "github-dlurl": "https://github.com/nullcpy/apks/releases/tag/com.vpn.free.hotspot.secure.vpnify"
   },
   "backdrops-morphe": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.backdrops.wallpapers",
     "app-name": "backdrops",
     "rv-brand": "morphe",
@@ -588,7 +588,7 @@
     "github-dlurl": "https://github.com/nullcpy/apks/releases/tag/com.byairapp.android"
   },
   "youtube-anddea": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "youtube",
     "patch-folder": "youtube",
@@ -605,7 +605,7 @@
     "github-dlurl": "https://github.com/nullcpy/apks/releases/tag/com.google.android.youtube"
   },
   "youtube-music-anddea": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "youtube-music",
     "patch-folder": "music",
@@ -1316,7 +1316,7 @@
     "github-dlurl": "https://github.com/nullcpy/apks/releases/tag/com.google.android.dialer"
   },
   "proton-mail-morphe": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "ch.protonmail.android",
     "app-name": "proton-mail",
     "rv-brand": "morphe",
@@ -1333,7 +1333,7 @@
     "github-dlurl": "https://github.com/nullcpy/apks/releases/tag/ch.protonmail.android"
   },
   "showly-morphe": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.michaldrabik.showly2",
     "app-name": "showly",
     "rv-brand": "morphe",
