@@ -166,10 +166,10 @@
   },
   "androidtv": {
     "repo": "ajstrick81/morphe-androidtv-patches",
-    "stable": "v1.72.2",
+    "stable": "v1.72.3",
     "prerelease": "pv-v15-fix-260",
     "blocked": false,
-    "stable_date": "2026-12-20T00:26:57Z",
+    "stable_date": "2026-12-20T17:56:07Z",
     "pre_date": "2026-10-25T23:57:43Z"
   },
   "revenge": {
@@ -233,8 +233,8 @@
     "repo": "hxreborn/morphe-patches",
     "stable": "v1.108.0",
     "stable_date": "2026-12-19T18:50:40Z",
-    "prerelease": "v1.109.0-dev.7",
-    "pre_date": "2026-12-20T13:35:28Z",
+    "prerelease": "v1.109.0-dev.9",
+    "pre_date": "2026-12-20T17:25:01Z",
     "blocked": false
   },
   "kiraio": {
@@ -265,8 +265,8 @@
     "repo": "franticg33k/morphe-patches",
     "stable": "v1.8.2",
     "stable_date": "2026-12-18T11:18:49Z",
-    "prerelease": "v1.8.3-dev.1",
-    "pre_date": "2026-12-19T00:27:39Z",
+    "prerelease": "v1.8.3-dev.2",
+    "pre_date": "2026-12-20T15:36:17Z",
     "blocked": false
   },
   "dh6k": {
