@@ -24,10 +24,10 @@
   "morphe": {
     "repo": "MorpheApp/morphe-patches",
     "stable": "v2.6.0",
-    "prerelease": "v2.7.0-dev.8",
+    "prerelease": "v2.7.0-dev.10",
     "blocked": false,
     "stable_date": "2026-12-14T09:40:44Z",
-    "pre_date": "2026-12-19T16:01:03Z"
+    "pre_date": "2026-12-20T14:32:28Z"
   },
   "piko": {
     "repo": "crimera/piko",
@@ -103,10 +103,10 @@
   },
   "rvxtra": {
     "repo": "BholeyKaBhakt/revanced-patches-xtra",
-    "stable": "v2.18.0",
+    "stable": "v2.18.1",
     "prerelease": "v2.0.4-dev.1",
     "blocked": false,
-    "stable_date": "2026-12-19T14:44:36Z",
+    "stable_date": "2026-12-20T05:26:48Z",
     "pre_date": "2026-05-20T08:17:53Z"
   },
   "meta": {
@@ -233,8 +233,8 @@
     "repo": "hxreborn/morphe-patches",
     "stable": "v1.108.0",
     "stable_date": "2026-12-19T18:50:40Z",
-    "prerelease": "v1.109.0-dev.1",
-    "pre_date": "2026-12-20T00:07:46Z",
+    "prerelease": "v1.109.0-dev.7",
+    "pre_date": "2026-12-20T13:35:28Z",
     "blocked": false
   },
   "kiraio": {
