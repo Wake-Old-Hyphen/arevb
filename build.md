@@ -1,14 +1,9 @@
-youtube-morphe (arm64-v8a): 21.35.448  
-youtube-morphe (arm-v7a): 21.35.448  
-youtube-music-morphe (arm64-v8a): 9.35.54  
-youtube-music-morphe (arm-v7a): 9.35.54  
-youtube-morphe-exp (arm64-v8a): 21.50.524  
-youtube-morphe-exp (arm-v7a): 21.50.524  
-youtube-music-morphe-exp (arm64-v8a): 9.51.51  
-reddit-morphe-exp (arm64-v8a): 2026.51.0  
-reddit-morphe-exp (arm-v7a): 2026.51.0  
-reddit-morphe (arm64-v8a): 2026.40.0  
-reddit-morphe (arm-v7a): 2026.40.0  
+automate-morphe (arm64-v8a): 1.54.0-play  
+automate-morphe (arm-v7a): 1.54.0-play  
+speedtest-morphe (arm64-v8a): 7.1.6  
+speedtest-morphe (arm-v7a): 7.1.6  
+backdrops-morphe (arm64-v8a): 6.6.2  
+backdrops-morphe (arm-v7a): 6.6.2  
 
 **Notes:**  
 • Install [MicroG-RE](https://github.com/MorpheApp/MicroG-RE/releases/latest) or [MicroG](https://github.com/ReVanced/GmsCore/releases/latest), required for Google APKs.  
@@ -17,5 +12,5 @@ reddit-morphe (arm-v7a): 2026.40.0
 [GitHub](https://github.com/nullcpy/rvb) | [Group](https://t.me/rvb27) | [Donate](https://fahim-ahmed05.github.io/donate) | [Website](https://nullcpy.github.io)
   
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: MorpheApp/patches-2.7.0-dev.10.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.10)  
+Patches: BholeyKaBhakt/patches-2.18.1.mpp  
+[Changelog](https://github.com/BholeyKaBhakt/revanced-patches-xtra/releases/tag/v2.18.1)  
