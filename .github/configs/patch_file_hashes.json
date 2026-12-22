@@ -217,8 +217,8 @@
       "shared": "9c1a23a60f7c23d80a34dd65ccd0ca50"
     },
     "stable": {
-      "com.google.android.inputmethod.latin": "75162c0c178892caa0e9b23b3dd42b73",
-      "shared": "c54f77976c98cb58ab6a435d0dc2641d"
+      "com.google.android.inputmethod.latin": "07d49480d2678b66441014a8adb1a253",
+      "shared": "8adc471e34b4b24e2584772716e6e18f"
     }
   },
   "jkennethcarino/adobo": {
@@ -260,8 +260,8 @@
   },
   "morpheapp/morphe-patches": {
     "dev": {
-      "com.google.android.apps.youtube.music": "3acac14c0eb7b3fffc4b9c367f081263",
-      "com.google.android.youtube": "bb0a1edeaf0ecff6b90dadef45e55f87",
+      "com.google.android.apps.youtube.music": "3335336560c394ed4c535c3c16f7ae50",
+      "com.google.android.youtube": "391eee27f02cf1393ef89aef1efd5b8a",
       "com.reddit.frontpage": "5c8f8c4745e62e10fbdd73ce69af510d",
       "shared": "f073a109dacb5b5ab1a5047ec3cec914"
     },

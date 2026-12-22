@@ -4,7 +4,7 @@
     "keys": [
       "discord-xposed"
     ],
-    "version": "344.13 - Stable"
+    "version": "359.24 - Stable"
   },
   "Google Photos": {
     "keys": [
@@ -17,6 +17,6 @@
       "instagram-instafel",
       "instagram-instafel-clone"
     ],
-    "version": "446.0.0.49.77"
+    "version": "460.0.0.45.74"
   }
 }
