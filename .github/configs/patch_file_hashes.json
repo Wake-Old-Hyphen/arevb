@@ -3,13 +3,13 @@
     "dev": {},
     "stable": {
       "com.amazon.amazonvideo.livingroom": "f68058a53847db5aaa1d475f034641b2",
-      "com.disney.disneyplus": "4ba5a3cd364db671e4c6ece7feb0df9b",
-      "com.netflix.ninja": "69df1e17aa8b1bdae518518434ff02c1",
+      "com.disney.disneyplus": "dd51b31130f7ced4ebdf4e61c443d168",
+      "com.netflix.ninja": "626a7879cf1dec2828f55feb123f484a",
       "com.peacocktv.peacockandroid": "4b451f61f738eda08d74af9c644eadf3",
       "com.tubitv": "a17cdb2a8273cad9f861442b9c4e18c1",
       "com.univision.prendetv": "709c9f7d3dce9242c350c8fa37599181",
-      "com.wbd.hbomax": "a867c12ba2eefc76604c74d03a4f4fd4",
-      "shared": "fe214d48b63c3c3ddd220035e5d1dfaa",
+      "com.wbd.hbomax": "35e19e48e53d6751e27a8381dc95f5da",
+      "shared": "5c33908dcd7a0e0954540146a127c038",
       "tv.pluto.android": "87d66945da8e7220be9b7d0f0061ef24"
     }
   },
@@ -85,9 +85,9 @@
   },
   "crimera/piko": {
     "dev": {
-      "com.instagram.android": "8c4a15f2f74dcf99ed7ad149157210cb",
-      "com.twitter.android": "c7c31a42bf11454dfa9738341d9bf135",
-      "shared": "8623b6edac2edd15d6b9ef6e6f10b733"
+      "com.instagram.android": "d98d8bcbd603626654ac1fb601b02a5e",
+      "com.twitter.android": "17473baeeef03bb5e995eb9fb4a00001",
+      "shared": "9f90b3ad2fba5fdd990795c89548a2ae"
     },
     "stable": {
       "com.instagram.android": "ccb19d971da0e3be6213da3eb2d8c0de",
@@ -260,10 +260,10 @@
   },
   "morpheapp/morphe-patches": {
     "dev": {
-      "com.google.android.apps.youtube.music": "e316d7b82bc54a8e913990e683dc0e26",
-      "com.google.android.youtube": "57217d767f8378782a26ae6ccb536a79",
-      "com.reddit.frontpage": "eeb619c6fddf0b6b6e3e4df6e965ddba",
-      "shared": "46b86e9c332da054e5614d0ca79c979e"
+      "com.google.android.apps.youtube.music": "f54fd60d58f2cd5bcf02b8306ebf028c",
+      "com.google.android.youtube": "719677f8628e7d084a6f969b74c42113",
+      "com.reddit.frontpage": "ce3fa74c5c1b5aadb105b45f84fa2ba1",
+      "shared": "3dd5f13eed0488605b4d5aa576185569"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "0e620e2c9011c52cbcd0d70424d06749",
@@ -309,13 +309,13 @@
     },
     "stable": {
       "com.adobe.psmobile": "3af93b0a4351fdd6a628f0e7db64d1fe",
-      "com.google.android.apps.photos": "c474bde9d57c2236e05e7a93221c6ea3",
-      "com.google.android.apps.recorder": "21e3d5c8609d3599be4457fa6006cc60",
-      "com.microblink.photomath": "896ec12a4703bf5ae14a7750fa88a292",
+      "com.google.android.apps.photos": "a081ae91caa14eacbf20c4e6ab029f27",
+      "com.google.android.apps.recorder": "bd7b62edc54d49d075530d8ca4e3d3f3",
+      "com.microblink.photomath": "5994e66e3c8957d8b710ad0308762e62",
       "com.microsoft.lens": "ea8a30734794405eb1deb4e826af3062",
-      "com.strava": "31302586ae06146266deded74bff2e24",
-      "com.viber.voip": "701e7b5fb3c3fb63a2bdf9d94d2abf6b",
-      "jp.pxv.android": "3e0c58a6d12e8075ddbcd8b22eee453d",
+      "com.strava": "8b1b9d0e5b1599c29a247a57b00db3f1",
+      "com.viber.voip": "58108413b49e9168e10bcee457207f3b",
+      "jp.pxv.android": "e1cad5b0414534efe65a659a78554788",
       "shared": "30500b6db4f67c18bdb86c102c75eaf3"
     }
   },
