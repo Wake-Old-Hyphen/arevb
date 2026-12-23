@@ -1,11 +1,3 @@
-disneyplus-morphe-androidtv (all): 26.16.0+rc2-2026.09.08  
-prime-video-morphe-androidtv (arm-v7a): 6.23.23+v15.5.0.70-armv7a  
-hbomax-morphe-androidtv (all): 7.9.0.61  
-peacock-morphe-androidtv (all): 7.10.102  
-tubi-morphe-androidtv (all): 10.40.5000  
-vix-morphe-androidtv (all): 4.46.0_tv  
-plutotv-morphe-androidtv (all): 5.66.0-leanback  
-netflix-morphe-androidtv (arm-v7a): 13.2.2  
 google-photos-morphe (arm64-v8a): 8.4.0.1038368332  
 google-photos-morphe (arm-v7a): 8.4.0.1038368332  
 google-recorder-morphe (arm64-v8a): 4.2.20261122.1036639304  
@@ -25,11 +17,8 @@ strava-morphe (arm-v7a): 477.14
 [GitHub](https://github.com/nullcpy/rvb) | [Group](https://t.me/rvb27) | [Donate](https://fahim-ahmed05.github.io/donate) | [Website](https://nullcpy.github.io)
   
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: ajstrick81/patches-1.72.5.mpp  
-[Changelog](https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.72.5)
-
 Patches: anddea/rvx-patches.reseam  
-[Changelog](https://github.com/anddea/revanced-patches/releases/tag/v5.0.0-dev.6)
+[Changelog](https://github.com/anddea/revanced-patches/releases/tag/v5.0.0-dev.7)
 
-Patches: RookieEnough/patches-1.6.7.mpp  
-[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.7)  
+Patches: RookieEnough/patches-1.7.0.mpp  
+[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.7.0)  
