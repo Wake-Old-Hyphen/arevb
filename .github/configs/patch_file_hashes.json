@@ -309,13 +309,13 @@
     },
     "stable": {
       "com.adobe.psmobile": "3af93b0a4351fdd6a628f0e7db64d1fe",
-      "com.google.android.apps.photos": "a081ae91caa14eacbf20c4e6ab029f27",
-      "com.google.android.apps.recorder": "bd7b62edc54d49d075530d8ca4e3d3f3",
-      "com.microblink.photomath": "5994e66e3c8957d8b710ad0308762e62",
+      "com.google.android.apps.photos": "68cc346c8565df484fbecce13549695e",
+      "com.google.android.apps.recorder": "803881e610cdde323484b83b38347a6a",
+      "com.microblink.photomath": "1388303cd0137ecd6f97677c4b9fb751",
       "com.microsoft.lens": "ea8a30734794405eb1deb4e826af3062",
-      "com.strava": "8b1b9d0e5b1599c29a247a57b00db3f1",
-      "com.viber.voip": "58108413b49e9168e10bcee457207f3b",
-      "jp.pxv.android": "e1cad5b0414534efe65a659a78554788",
+      "com.strava": "543eebaec149a8f0dbb44aafb8192b94",
+      "com.viber.voip": "b167e28f3c99724a11f357aaab60d684",
+      "jp.pxv.android": "2811647053c18d644e8fdf814876a323",
       "shared": "30500b6db4f67c18bdb86c102c75eaf3"
     }
   },

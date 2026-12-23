@@ -7,18 +7,18 @@
   },
   "devanced": {
     "repo": "RookieEnough/De-Vanced",
-    "stable": "v1.6.7",
+    "stable": "v1.7.0",
     "prerelease": "v1.6.6-dev.1",
     "blocked": false,
-    "stable_date": "2026-12-22T16:49:14Z",
+    "stable_date": "2026-12-23T08:35:48Z",
     "pre_date": "2026-11-29T14:31:49Z"
   },
   "anddea": {
     "repo": "anddea/revanced-patches",
-    "stable": "v5.0.0-dev.6",
+    "stable": "v5.0.0-dev.7",
     "prerelease": "v4.4.0-dev.9",
     "blocked": false,
-    "stable_date": "2026-12-22T18:02:10Z",
+    "stable_date": "2026-12-23T10:20:50Z",
     "pre_date": "2026-11-23T10:46:28Z"
   },
   "morphe": {
