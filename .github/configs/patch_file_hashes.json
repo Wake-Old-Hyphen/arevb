@@ -213,8 +213,8 @@
   },
   "jasonwu1994/gboard-patches": {
     "dev": {
-      "com.google.android.inputmethod.latin": "a3c5c379210c43fdd0240050a2a18402",
-      "shared": "9c1a23a60f7c23d80a34dd65ccd0ca50"
+      "com.google.android.inputmethod.latin": "ca613343a8c0b4bd4e27a8962a8103a0",
+      "shared": "ca0659e123f0e7aa869eb6a6c911b218"
     },
     "stable": {
       "com.google.android.inputmethod.latin": "07d49480d2678b66441014a8adb1a253",
@@ -260,10 +260,10 @@
   },
   "morpheapp/morphe-patches": {
     "dev": {
-      "com.google.android.apps.youtube.music": "deb063a077dd91ddabcac7acdb49840b",
-      "com.google.android.youtube": "84bd94fe9b688be647d6b8bfffa24e51",
-      "com.reddit.frontpage": "cdd0fbf6f998659aba611e720a497413",
-      "shared": "3f278e5040b839a3f039f0de9ad95623"
+      "com.google.android.apps.youtube.music": "9b5bbc12c68a115f6a44522243aba177",
+      "com.google.android.youtube": "ab60facc703f5316d8ac0d6b9c21c0f1",
+      "com.reddit.frontpage": "c05d4246155769686b3f28f07bc0df92",
+      "shared": "87a131f798b9324abd28011a4b5cb0b3"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "0e620e2c9011c52cbcd0d70424d06749",
