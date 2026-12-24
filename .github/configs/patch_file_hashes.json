@@ -90,9 +90,9 @@
       "shared": "9f90b3ad2fba5fdd990795c89548a2ae"
     },
     "stable": {
-      "com.instagram.android": "ccb19d971da0e3be6213da3eb2d8c0de",
-      "com.twitter.android": "191376a2b4968d579f96e95f82bfe024",
-      "shared": "d137aa2f035da05edb86a97ec52307f7"
+      "com.instagram.android": "90acb1123df16fba174b8482506e6c91",
+      "com.twitter.android": "17473baeeef03bb5e995eb9fb4a00001",
+      "shared": "9f90b3ad2fba5fdd990795c89548a2ae"
     }
   },
   "dh6k/morphe-patches": {
@@ -260,8 +260,8 @@
   },
   "morpheapp/morphe-patches": {
     "dev": {
-      "com.google.android.apps.youtube.music": "9b5bbc12c68a115f6a44522243aba177",
-      "com.google.android.youtube": "ab60facc703f5316d8ac0d6b9c21c0f1",
+      "com.google.android.apps.youtube.music": "0c8ad3409e4231d884ba027ede2327b7",
+      "com.google.android.youtube": "a9deccb431c663105d43b48634beb7b4",
       "com.reddit.frontpage": "c05d4246155769686b3f28f07bc0df92",
       "shared": "87a131f798b9324abd28011a4b5cb0b3"
     },

@@ -15,26 +15,26 @@
   },
   "anddea": {
     "repo": "anddea/revanced-patches",
-    "stable": "v5.0.0-dev.7",
+    "stable": "v5.0.0",
     "prerelease": "v4.4.0-dev.9",
     "blocked": false,
-    "stable_date": "2026-12-23T10:20:50Z",
+    "stable_date": "2026-12-24T09:31:28Z",
     "pre_date": "2026-11-23T10:46:28Z"
   },
   "morphe": {
     "repo": "MorpheApp/morphe-patches",
     "stable": "v2.7.0",
-    "prerelease": "v2.8.0-dev.3",
+    "prerelease": "v2.8.0-dev.4",
     "blocked": false,
     "stable_date": "2026-12-22T10:31:41Z",
-    "pre_date": "2026-12-23T19:46:41Z"
+    "pre_date": "2026-12-24T11:10:28Z"
   },
   "piko": {
     "repo": "crimera/piko",
-    "stable": "v3.12.0",
+    "stable": "v3.13.0",
     "prerelease": "v3.13.0-dev.5",
     "blocked": false,
-    "stable_date": "2026-12-06T15:00:52Z",
+    "stable_date": "2026-12-24T11:03:01Z",
     "pre_date": "2026-12-23T16:37:03Z"
   },
   "hoodles": {
@@ -233,8 +233,8 @@
     "repo": "hxreborn/morphe-patches",
     "stable": "v1.110.0",
     "stable_date": "2026-12-23T00:09:22Z",
-    "prerelease": "v1.111.0-dev.2",
-    "pre_date": "2026-12-23T20:43:27Z",
+    "prerelease": "v1.111.0-dev.3",
+    "pre_date": "2026-12-24T06:13:02Z",
     "blocked": false
   },
   "kiraio": {
