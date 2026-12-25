@@ -1,5 +1,11 @@
-reddit-morphe-adobo (arm64-v8a): 2026.51.0  
-reddit-morphe-adobo (arm-v7a): 2026.51.0  
+disneyplus-morphe-androidtv (all): 26.16.0+rc2-2026.09.08  
+prime-video-morphe-androidtv (arm-v7a): 6.23.23+v15.5.0.70-armv7a  
+hbomax-morphe-androidtv (all): 7.9.0.61  
+peacock-morphe-androidtv (all): 7.10.102  
+tubi-morphe-androidtv (all): 10.40.5000  
+vix-morphe-androidtv (all): 4.46.0_tv  
+plutotv-morphe-androidtv (all): 5.66.0-leanback  
+netflix-morphe-androidtv (arm-v7a): 13.2.2  
 
 **Notes:**  
 • Install [MicroG-RE](https://github.com/MorpheApp/MicroG-RE/releases/latest) or [MicroG](https://github.com/ReVanced/GmsCore/releases/latest), required for Google APKs.  
@@ -8,5 +14,5 @@ reddit-morphe-adobo (arm-v7a): 2026.51.0
 [GitHub](https://github.com/nullcpy/rvb) | [Group](https://t.me/rvb27) | [Donate](https://fahim-ahmed05.github.io/donate) | [Website](https://nullcpy.github.io)
   
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: jkennethcarino/patches-2.1.0-dev.3.mpp  
-[Changelog](https://github.com/jkennethcarino/adobo/releases/tag/v2.1.0-dev.3)  
+Patches: ajstrick81/patches-1.73.0.mpp  
+[Changelog](https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.73.0)  
