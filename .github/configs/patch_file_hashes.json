@@ -185,9 +185,9 @@
   "hxreborn/morphe-patches": {
     "dev": {},
     "stable": {
-      "ch.protonmail.android": "e37e1ae6b4c8d822cb6386c4ccc00ee2",
-      "com.michaldrabik.showly2": "b0ea5e7a7f53c93d7504a7b3ee3a4270",
-      "shared": "5f0631c0720c0346dfaf056ac9d0bb5a"
+      "ch.protonmail.android": "2ed0f931182c71266dfecb087fc22b6e",
+      "com.michaldrabik.showly2": "7b6b97ce449dd54265c5cdc7a5ca553a",
+      "shared": "d307676c78445e9b2d811effa661a597"
     }
   },
   "icysymmetra/tiktok-patches-for-morphe": {

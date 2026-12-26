@@ -231,10 +231,10 @@
   },
   "hxreborn": {
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.111.0",
-    "stable_date": "2026-12-25T00:07:54Z",
-    "prerelease": "v1.112.0-dev.5",
-    "pre_date": "2026-12-25T17:57:38Z",
+    "stable": "v1.112.0",
+    "stable_date": "2026-12-26T00:08:11Z",
+    "prerelease": "v1.112.0-dev.8",
+    "pre_date": "2026-12-25T23:24:27Z",
     "blocked": false
   },
   "kiraio": {
