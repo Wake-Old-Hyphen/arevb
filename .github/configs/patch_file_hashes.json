@@ -217,8 +217,8 @@
       "shared": "ca0659e123f0e7aa869eb6a6c911b218"
     },
     "stable": {
-      "com.google.android.inputmethod.latin": "07d49480d2678b66441014a8adb1a253",
-      "shared": "8adc471e34b4b24e2584772716e6e18f"
+      "com.google.android.inputmethod.latin": "0efd8e46251915f27c980ec1002d3eba",
+      "shared": "79ad015f145fea5ec76597a215443099"
     }
   },
   "jkennethcarino/adobo": {
@@ -260,10 +260,10 @@
   },
   "morpheapp/morphe-patches": {
     "dev": {
-      "com.google.android.apps.youtube.music": "24227417b22e8c32da7e43f089fcb800",
-      "com.google.android.youtube": "8b799f8af1f4f82ba54878940aec343c",
-      "com.reddit.frontpage": "3bdbdb6da7cb6231fdb828ba67c9a500",
-      "shared": "11a6946451fc1d9c9a185beccea78422"
+      "com.google.android.apps.youtube.music": "9b3db45121d406626604ae0a2c2429ad",
+      "com.google.android.youtube": "87ccac127bbab8e81e4d69f400ed6983",
+      "com.reddit.frontpage": "8b17d64cddff18f82c4936b68d3ec179",
+      "shared": "011df16586e3e35e4af554d52343c630"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "24227417b22e8c32da7e43f089fcb800",
@@ -304,19 +304,19 @@
   },
   "rookieenough/de-vanced": {
     "dev": {
-      "com.google.android.apps.photos": "71da3ff99a8dfce8c93959a1562d51ba",
-      "shared": "87c72d7c5db5f8dc7cabb1d8ddf87bc8"
+      "com.google.android.apps.photos": "25c61f6f01034b3818f8f17fff1a41c4",
+      "shared": "5bd32538016c586bd6ff2e59c4521725"
     },
     "stable": {
-      "com.adobe.psmobile": "3af93b0a4351fdd6a628f0e7db64d1fe",
-      "com.google.android.apps.photos": "71da3ff99a8dfce8c93959a1562d51ba",
-      "com.google.android.apps.recorder": "803881e610cdde323484b83b38347a6a",
-      "com.microblink.photomath": "1388303cd0137ecd6f97677c4b9fb751",
-      "com.microsoft.lens": "ea8a30734794405eb1deb4e826af3062",
-      "com.strava": "543eebaec149a8f0dbb44aafb8192b94",
-      "com.viber.voip": "b167e28f3c99724a11f357aaab60d684",
-      "jp.pxv.android": "2811647053c18d644e8fdf814876a323",
-      "shared": "87c72d7c5db5f8dc7cabb1d8ddf87bc8"
+      "com.adobe.psmobile": "45f299fdddc4ece76b0113e294118ebc",
+      "com.google.android.apps.photos": "25c61f6f01034b3818f8f17fff1a41c4",
+      "com.google.android.apps.recorder": "5e4714c33dce6979169efa7267828af8",
+      "com.microblink.photomath": "5fd01e779b37936df182198d6cb033b9",
+      "com.microsoft.lens": "dcb422669335ca81b2b033885f4c3c56",
+      "com.strava": "064fcb1ca3b4702d13bb536e1d7d87d0",
+      "com.viber.voip": "6387d4f30fe96bbdb6b08be24c0058ba",
+      "jp.pxv.android": "6186ecc672574ea19e364a0dcc92da55",
+      "shared": "5bd32538016c586bd6ff2e59c4521725"
     }
   },
   "rushiranpise/morphe-patches": {
