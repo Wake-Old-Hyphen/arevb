@@ -239,7 +239,7 @@
   "kondratjev/morphe-patches": {
     "dev": {},
     "stable": {
-      "com.fatsecret.android": "17a1ec01188771da405effd248160df7",
+      "com.fatsecret.android": "12a92539345924f85b93b0ce389758e3",
       "com.soundcloud.android": "18fa8ae3d83872c0c3eb02c7fedcb05a",
       "shared": "eeeba4a4264fe2fcc53a5bbcaa76733b"
     }
