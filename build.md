@@ -1,5 +1,15 @@
-threads-morphe (arm64-v8a): 434.0.0.41.74  
-poweramp-morphe (all): build-1025-bundle-play  
+youtube-morphe (arm64-v8a): 21.40.166  
+youtube-morphe (arm-v7a): 21.40.166  
+youtube-music-morphe (arm64-v8a): 9.40.51  
+youtube-music-morphe (arm-v7a): 9.40.51  
+youtube-morphe-exp (arm64-v8a): 21.51.370  
+youtube-morphe-exp (arm-v7a): 21.51.370  
+youtube-music-morphe-exp (arm64-v8a): 9.51.51  
+youtube-music-morphe-exp (arm-v7a): 9.51.51  
+reddit-morphe-exp (arm64-v8a): 2026.52.0  
+reddit-morphe-exp (arm-v7a): 2026.52.0  
+reddit-morphe (arm64-v8a): 2026.40.0  
+reddit-morphe (arm-v7a): 2026.40.0  
 
 **Notes:**  
 • Install [MicroG-RE](https://github.com/MorpheApp/MicroG-RE/releases/latest) or [MicroG](https://github.com/ReVanced/GmsCore/releases/latest), required for Google APKs.  
@@ -7,12 +17,6 @@ poweramp-morphe (all): build-1025-bundle-play
 
 [GitHub](https://github.com/nullcpy/rvb) | [Group](https://t.me/rvb27) | [Donate](https://fahim-ahmed05.github.io/donate) | [Website](https://nullcpy.github.io)
   
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: arandomhooman/patches-1.56.2.mpp  
-[Changelog](https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.56.2)
-
-Patches: durgesh0505/patches-1.28.0.mpp  
-[Changelog](https://github.com/durgesh0505/chiggi_morphe_patches/releases/tag/v1.28.0)
-
-Patches: hxreborn/patches-1.113.0.mpp  
-[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0)  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+Patches: MorpheApp/patches-2.9.0-dev.3.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.3)  
