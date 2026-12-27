@@ -31,7 +31,7 @@
       "com.adobe.reader": "eab937553954116a13d220032965c949",
       "com.camerasideas.instashot": "78c9f84c54e3f8b32ceaf574d2e6c76a",
       "com.google.android.dialer": "58a0ea1c4971e4e705d292cfceef5b3f",
-      "com.maxmpz.audioplayer": "6a3a536a872c6301340d3de994fd13aa",
+      "com.maxmpz.audioplayer": "23879a4a020b04d710f64f9cc8f2272a",
       "com.overdevs.at4k": "aacadc3b9c4bb1abc93ef1fec3d23400",
       "com.paget96.batteryguru": "9fad4e56a6eacf6894b23807c4106137",
       "com.realbyteapps.moneymanagerfree": "b9e5b1df052f0ce024a4baa510b9ea61",
@@ -108,7 +108,7 @@
     "dev": {},
     "stable": {
       "com.instagram.barcelona": "8154ad9811995b4f49bbeea5611f6776",
-      "shared": "17913a7ed506ebb80de04aa98b70bf48"
+      "shared": "262eb5d4b3d8af858e6aa3c254b83e39"
     }
   },
   "franticg33k/morphe-patches": {
@@ -185,9 +185,9 @@
   "hxreborn/morphe-patches": {
     "dev": {},
     "stable": {
-      "ch.protonmail.android": "2ed0f931182c71266dfecb087fc22b6e",
-      "com.michaldrabik.showly2": "7b6b97ce449dd54265c5cdc7a5ca553a",
-      "shared": "d307676c78445e9b2d811effa661a597"
+      "ch.protonmail.android": "e9cf1be1e293df5b603e498ad9ab4e4d",
+      "com.michaldrabik.showly2": "c93dfdc3d7010b778f8e3a97aa222d2d",
+      "shared": "dc3a3aa105c0c9439bd95f3829b99c5b"
     }
   },
   "icysymmetra/tiktok-patches-for-morphe": {
@@ -213,8 +213,8 @@
   },
   "jasonwu1994/gboard-patches": {
     "dev": {
-      "com.google.android.inputmethod.latin": "ca613343a8c0b4bd4e27a8962a8103a0",
-      "shared": "ca0659e123f0e7aa869eb6a6c911b218"
+      "com.google.android.inputmethod.latin": "05c8ab757ebef5f8e89313724559ac14",
+      "shared": "d46a0d914c977af72612d8ea07091f9f"
     },
     "stable": {
       "com.google.android.inputmethod.latin": "0efd8e46251915f27c980ec1002d3eba",
