@@ -4,7 +4,7 @@
     "stable": {
       "com.amazon.amazonvideo.livingroom": "f68058a53847db5aaa1d475f034641b2",
       "com.disney.disneyplus": "4a552d628e60a6b17f8005100268fcab",
-      "com.netflix.ninja": "a0e4570049874f4fb35222b5cb34b2d9",
+      "com.netflix.ninja": "7bd46de7a0fbec96cb33d4fdb15ee844",
       "com.peacocktv.peacockandroid": "4b451f61f738eda08d74af9c644eadf3",
       "com.tubitv": "a17cdb2a8273cad9f861442b9c4e18c1",
       "com.univision.prendetv": "709c9f7d3dce9242c350c8fa37599181",
@@ -213,8 +213,8 @@
   },
   "jasonwu1994/gboard-patches": {
     "dev": {
-      "com.google.android.inputmethod.latin": "05c8ab757ebef5f8e89313724559ac14",
-      "shared": "d46a0d914c977af72612d8ea07091f9f"
+      "com.google.android.inputmethod.latin": "8047040bba83e4c1ced3134a67f139b0",
+      "shared": "69e5d51804b8e2e6916c73737e518b59"
     },
     "stable": {
       "com.google.android.inputmethod.latin": "0efd8e46251915f27c980ec1002d3eba",
@@ -322,22 +322,22 @@
   "rushiranpise/morphe-patches": {
     "dev": {},
     "stable": {
-      "app.ninjavpn.android": "51d25c2140149496a6cef87d643c3d29",
-      "au.com.shiftyjelly.pocketcasts": "e18f5ee9b68ed85c066fffe4d99f7c15",
-      "com.accuweather.android": "a08471744be56b69265a926687e344bd",
-      "com.adguard.android": "82edb30b0cfd610d1ef7bc238fac665c",
-      "com.cloudflare.onedotonedotonedotone": "63de83676713bec4b8ac69540524f906",
+      "app.ninjavpn.android": "92b68a79aa31238cb50997db61bf627d",
+      "au.com.shiftyjelly.pocketcasts": "5017490aa7f4bc2fa3b16eab56485651",
+      "com.accuweather.android": "b5d6d4f7bba28224605023354f99f140",
+      "com.adguard.android": "0a071507c599ffebb2a9f832ff2fcf1f",
+      "com.cloudflare.onedotonedotonedotone": "52ba61f0564870a53752b42ce5a1eced",
       "com.community.mbox.tv": "d41d8cd98f00b204e9800998ecf8427e",
       "com.dubox.drive": "d41d8cd98f00b204e9800998ecf8427e",
-      "com.facebook.orca": "f481ab874edaa259cd163c12b6c0d001",
-      "com.google.android.apps.photos": "28dc7f4e0c781be4a41b8d4b96c1c227",
-      "com.rarlab.rar": "c4b5f5317c5003c0a4dd123996bcaeff",
-      "com.weather.Weather": "139a3a337318f3903c0d57302b351155",
-      "com.windscribe.vpn": "7893e044f9ea6d60d8574fbf3e2600af",
-      "in.amazon.mShop.android.shopping": "2a99430c94092635a3265993a10db8b5",
-      "it.mirko.beta": "f311c9da7c7a7ee4d06f2c432c7e498e",
-      "org.hola.play": "170596c0742f49045d2095be53e55f84",
-      "shared": "3feee68e9fca7acb1461160dc0edc12a"
+      "com.facebook.orca": "4b3b383adc92ecebf06fb9fabd2bed9c",
+      "com.google.android.apps.photos": "446d89896fa0ca26e05d6af6d012fc81",
+      "com.rarlab.rar": "f462018ae8d17600ceef023fc66841c1",
+      "com.weather.Weather": "a59a4b0126f8b6b85a5a9e110839008a",
+      "com.windscribe.vpn": "d0edccbca7eeee3c4360bc8c86b84be6",
+      "in.amazon.mShop.android.shopping": "9773efb8d0eab0da631098ce8dfa99ce",
+      "it.mirko.beta": "f7c0ab81958436c6295ab7b8b95ac6b7",
+      "org.hola.play": "0b8e2e9df2fa6a6f5ef5653e6e775d1e",
+      "shared": "5d5fe673f98afb18947a3fc52f8f5b86"
     }
   }
 }
