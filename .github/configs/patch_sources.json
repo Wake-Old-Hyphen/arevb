@@ -24,10 +24,10 @@
   "morphe": {
     "repo": "MorpheApp/morphe-patches",
     "stable": "v2.8.0",
-    "prerelease": "v2.9.0-dev.4",
+    "prerelease": "v2.9.0-dev.6",
     "blocked": false,
     "stable_date": "2026-12-25T12:28:12Z",
-    "pre_date": "2026-12-28T12:15:16Z"
+    "pre_date": "2026-12-29T10:15:25Z"
   },
   "piko": {
     "repo": "crimera/piko",
@@ -231,10 +231,10 @@
   },
   "hxreborn": {
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.115.0",
-    "stable_date": "2026-12-28T10:04:42Z",
-    "prerelease": "v1.115.0-dev.2",
-    "pre_date": "2026-12-28T09:56:13Z",
+    "stable": "v1.116.0",
+    "stable_date": "2026-12-29T08:38:19Z",
+    "prerelease": "v1.116.0-dev.2",
+    "pre_date": "2026-12-29T08:25:21Z",
     "blocked": false
   },
   "kiraio": {
