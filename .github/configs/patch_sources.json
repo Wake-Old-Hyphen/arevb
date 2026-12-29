@@ -48,10 +48,10 @@
   "adobo": {
     "repo": "jkennethcarino/adobo",
     "stable": "v2.0.1",
-    "prerelease": "v2.1.0-dev.4",
+    "prerelease": "v2.1.0-dev.5",
     "blocked": false,
     "stable_date": "2026-11-21T17:19:34Z",
-    "pre_date": "2026-12-28T11:56:18Z"
+    "pre_date": "2026-12-29T15:36:47Z"
   },
   "rvexp": {
     "repo": "Aunali321/ReVancedExperiments",
@@ -231,10 +231,10 @@
   },
   "hxreborn": {
     "repo": "hxreborn/morphe-patches",
-    "stable": "v1.116.0",
-    "stable_date": "2026-12-29T08:38:19Z",
-    "prerelease": "v1.116.0-dev.2",
-    "pre_date": "2026-12-29T08:25:21Z",
+    "stable": "v1.117.0",
+    "stable_date": "2026-12-29T13:56:10Z",
+    "prerelease": "v1.118.0-dev.2",
+    "pre_date": "2026-12-29T21:16:17Z",
     "blocked": false
   },
   "kiraio": {
