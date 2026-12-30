@@ -1,5 +1,5 @@
-gboard-morphe (arm64-v8a): 18.8.3.1022711984-release-arm64-v8a  
-gboard-morphe-clone (arm64-v8a): 18.8.3.1022711984-release-arm64-v8a  
+tubi-morphe-androidtv (all): 10.40.5000  
+plutotv-morphe-androidtv (all): 5.66.0-leanback  
 
 **Notes:**  
 • Install [MicroG-RE](https://github.com/MorpheApp/MicroG-RE/releases/latest) or [MicroG](https://github.com/ReVanced/GmsCore/releases/latest), required for Google APKs.  
@@ -8,5 +8,5 @@ gboard-morphe-clone (arm64-v8a): 18.8.3.1022711984-release-arm64-v8a
 [GitHub](https://github.com/nullcpy/rvb) | [Group](https://t.me/rvb27) | [Donate](https://fahim-ahmed05.github.io/donate) | [Website](https://nullcpy.github.io)
   
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: jasonwu1994/patches-5.4.0-dev.1.mpp  
-[Changelog](https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.4.0-dev.1)  
+Patches: ajstrick81/patches-1.74.0.mpp  
+[Changelog](https://github.com/ajstrick81/morphe-androidtv-patches/releases/tag/v1.74.0)  
