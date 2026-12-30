@@ -85,9 +85,9 @@
   },
   "crimera/piko": {
     "dev": {
-      "com.instagram.android": "90acb1123df16fba174b8482506e6c91",
-      "com.twitter.android": "7f5a0cc298962645575ab7c94843db93",
-      "shared": "9f90b3ad2fba5fdd990795c89548a2ae"
+      "com.instagram.android": "814973988f73949077141edd97d02b12",
+      "com.twitter.android": "fe5f5c231a328b7b0a9513222cbdd185",
+      "shared": "50118ec002b9a5782e8881c61cee0afd"
     },
     "stable": {
       "com.instagram.android": "90acb1123df16fba174b8482506e6c91",
@@ -304,8 +304,8 @@
   },
   "rookieenough/de-vanced": {
     "dev": {
-      "com.google.android.apps.photos": "25c61f6f01034b3818f8f17fff1a41c4",
-      "shared": "5bd32538016c586bd6ff2e59c4521725"
+      "com.google.android.apps.photos": "37a65cf870370685960f45198ccd4945",
+      "shared": "e92e3e868ee3a1a0ddd7f6ebb9f08fe6"
     },
     "stable": {
       "com.adobe.psmobile": "45f299fdddc4ece76b0113e294118ebc",
