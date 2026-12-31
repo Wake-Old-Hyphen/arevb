@@ -86,8 +86,8 @@
   "crimera/piko": {
     "dev": {
       "com.instagram.android": "814973988f73949077141edd97d02b12",
-      "com.twitter.android": "fe5f5c231a328b7b0a9513222cbdd185",
-      "shared": "50118ec002b9a5782e8881c61cee0afd"
+      "com.twitter.android": "a70bf7818c46260d5994fb2cf0aaa791",
+      "shared": "a492be015af9043b52af207b8ddb74e0"
     },
     "stable": {
       "com.instagram.android": "90acb1123df16fba174b8482506e6c91",
@@ -224,12 +224,12 @@
   "jkennethcarino/adobo": {
     "dev": {
       "com.reddit.frontpage": "f919c50887d15d8ad2f3b36d2f5d1330",
-      "shared": "181424c2fa9254806849da7320827518"
+      "shared": "09952e199b69af8c7e54e7a23d76d02e"
     },
     "stable": {
-      "com.imdb.mobile": "615c4ea3b045b0099ad7d68f6bd23fe9",
-      "com.reddit.frontpage": "7edce35afeb830bf89611fca6f1eafc5",
-      "shared": "901232ada5d0e3142e1f08be0a83ab5f"
+      "com.imdb.mobile": "60b5f3ffd1ea29aef5195289cb8ee591",
+      "com.reddit.frontpage": "f919c50887d15d8ad2f3b36d2f5d1330",
+      "shared": "09952e199b69af8c7e54e7a23d76d02e"
     }
   },
   "kiraio-moe/lain-patches": {
@@ -260,10 +260,10 @@
   },
   "morpheapp/morphe-patches": {
     "dev": {
-      "com.google.android.apps.youtube.music": "3527745781ff1a48166ef7635e50829f",
-      "com.google.android.youtube": "2e55e2da53fc525e1b9861a5efb4f404",
-      "com.reddit.frontpage": "c31d3805edc2e8ee230b6d5f261d7a63",
-      "shared": "5b19806e4f7b9d082c57e7bf99854c07"
+      "com.google.android.apps.youtube.music": "d5ce20e4bb3e165c17c8137a8b88535a",
+      "com.google.android.youtube": "2d5bb797408fc8418a3e742664af777e",
+      "com.reddit.frontpage": "7bb8dffd62b50507826bb3889fa2a57e",
+      "shared": "28149d1fce3b5b3fa2b37b73ddc0eab7"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "24227417b22e8c32da7e43f089fcb800",

@@ -24,18 +24,18 @@
   "morphe": {
     "repo": "MorpheApp/morphe-patches",
     "stable": "v2.8.0",
-    "prerelease": "v2.9.0-dev.7",
+    "prerelease": "v2.9.0-dev.8",
     "blocked": false,
     "stable_date": "2026-12-25T12:28:12Z",
-    "pre_date": "2026-12-30T08:13:41Z"
+    "pre_date": "2026-12-31T11:40:05Z"
   },
   "piko": {
     "repo": "crimera/piko",
     "stable": "v3.13.0",
-    "prerelease": "v3.14.0-dev.2",
+    "prerelease": "v3.14.0-dev.3",
     "blocked": false,
     "stable_date": "2026-12-24T11:03:01Z",
-    "pre_date": "2026-12-30T18:32:56Z"
+    "pre_date": "2026-12-31T09:02:30Z"
   },
   "hoodles": {
     "repo": "hoo-dles/morphe-patches",
@@ -47,11 +47,11 @@
   },
   "adobo": {
     "repo": "jkennethcarino/adobo",
-    "stable": "v2.0.1",
-    "prerelease": "v2.1.0-dev.5",
+    "stable": "v2.1.0",
+    "prerelease": "v2.1.0-dev.7",
     "blocked": false,
-    "stable_date": "2026-11-21T17:19:34Z",
-    "pre_date": "2026-12-29T15:36:47Z"
+    "stable_date": "2026-12-31T14:40:37Z",
+    "pre_date": "2026-12-31T14:36:33Z"
   },
   "rvexp": {
     "repo": "Aunali321/ReVancedExperiments",
@@ -192,10 +192,10 @@
     "repo": "IMXEren/mix-patches",
     "host": "gitlab",
     "stable": "v2.0.0",
-    "prerelease": "v2.1.0-dev.15",
+    "prerelease": "v2.1.0-dev.16",
     "blocked": false,
     "stable_date": "2026-12-05T09:26:29.605Z",
-    "pre_date": "2026-12-30T12:15:01.690Z"
+    "pre_date": "2026-12-31T14:27:18.642Z"
   },
   "quantavil": {
     "repo": "quantavil/edge-morphe-patches",
@@ -233,8 +233,8 @@
     "repo": "hxreborn/morphe-patches",
     "stable": "v1.118.1",
     "stable_date": "2026-12-31T00:07:07Z",
-    "prerelease": "v1.118.1-dev.3",
-    "pre_date": "2026-12-30T23:27:05Z",
+    "prerelease": "v1.119.0-dev.1",
+    "pre_date": "2026-12-31T11:48:24Z",
     "blocked": false
   },
   "kiraio": {
