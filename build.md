@@ -1,5 +1,6 @@
-gboard-morphe (arm64-v8a): 18.8.3.1022711984-release-arm64-v8a  
-gboard-morphe-clone (arm64-v8a): 18.8.3.1022711984-release-arm64-v8a  
+imdb-morphe (all): 9.3.8  
+reddit-morphe-adobo (arm64-v8a): 2026.52.0  
+reddit-morphe-adobo (arm-v7a): 2026.52.0  
 
 **Notes:**  
 • Install [MicroG-RE](https://github.com/MorpheApp/MicroG-RE/releases/latest) or [MicroG](https://github.com/ReVanced/GmsCore/releases/latest), required for Google APKs.  
@@ -8,5 +9,5 @@ gboard-morphe-clone (arm64-v8a): 18.8.3.1022711984-release-arm64-v8a
 [GitHub](https://github.com/nullcpy/rvb) | [Group](https://t.me/rvb27) | [Donate](https://fahim-ahmed05.github.io/donate) | [Website](https://nullcpy.github.io)
   
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: jasonwu1994/patches-5.4.0-dev.3.mpp  
-[Changelog](https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.4.0-dev.3)  
+Patches: jkennethcarino/patches-2.1.0.mpp  
+[Changelog](https://github.com/jkennethcarino/adobo/releases/tag/v2.1.0)  
