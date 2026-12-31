@@ -185,9 +185,9 @@
   "hxreborn/morphe-patches": {
     "dev": {},
     "stable": {
-      "ch.protonmail.android": "e42f1a0c485f299b41ff08466474df2e",
-      "com.michaldrabik.showly2": "457ec148ebcb6c8e50fbdd3376562ce8",
-      "shared": "fd0048cf619a15cdc7083ad5106d5f19"
+      "ch.protonmail.android": "c0a2e58e545b3e57d4e7bd376b66eb28",
+      "com.michaldrabik.showly2": "9cead3fa6622d54afbe89b5a77fd4058",
+      "shared": "3856549b18cf32c778b6ce8780431276"
     }
   },
   "icysymmetra/tiktok-patches-for-morphe": {
@@ -213,8 +213,8 @@
   },
   "jasonwu1994/gboard-patches": {
     "dev": {
-      "com.google.android.inputmethod.latin": "ba6beb668bcca8883117cb600b06ea5d",
-      "shared": "ce9875cd74c9c524b8f70f86f5dddb16"
+      "com.google.android.inputmethod.latin": "3c119a6087bf8436b6f9e9724ce56546",
+      "shared": "b1af812ac126443b8dc6423956349d43"
     },
     "stable": {
       "com.google.android.inputmethod.latin": "a3e35919a8b47fd031a9507da8118a2c",
