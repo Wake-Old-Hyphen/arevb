@@ -185,9 +185,9 @@
   "hxreborn/morphe-patches": {
     "dev": {},
     "stable": {
-      "ch.protonmail.android": "c0a2e58e545b3e57d4e7bd376b66eb28",
-      "com.michaldrabik.showly2": "9cead3fa6622d54afbe89b5a77fd4058",
-      "shared": "3856549b18cf32c778b6ce8780431276"
+      "ch.protonmail.android": "5709b9116c80fcef57662245c6bee901",
+      "com.michaldrabik.showly2": "bde20572dfb0116808c706bf651f45eb",
+      "shared": "4f9055cf3c27954513ef51c5fae30d13"
     }
   },
   "icysymmetra/tiktok-patches-for-morphe": {
@@ -260,10 +260,10 @@
   },
   "morpheapp/morphe-patches": {
     "dev": {
-      "com.google.android.apps.youtube.music": "d5ce20e4bb3e165c17c8137a8b88535a",
-      "com.google.android.youtube": "2d5bb797408fc8418a3e742664af777e",
-      "com.reddit.frontpage": "7bb8dffd62b50507826bb3889fa2a57e",
-      "shared": "28149d1fce3b5b3fa2b37b73ddc0eab7"
+      "com.google.android.apps.youtube.music": "ad9436f1b07187c73985cbf790015b5f",
+      "com.google.android.youtube": "eff2382ae4581fb91abb7df51dfa9e9e",
+      "com.reddit.frontpage": "871cc8e6a2e7875c686511d3d87d08a0",
+      "shared": "5755a512660cc882be7baeb23fe00310"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "24227417b22e8c32da7e43f089fcb800",
