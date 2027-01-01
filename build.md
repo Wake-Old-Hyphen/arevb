@@ -1,7 +1,15 @@
-twitter-morphe (arm64-v8a): 12.54.4-prod.01  
-twitter-morphe (arm-v7a): 12.54.4-prod.01  
-twitter-morphe-materialu (arm64-v8a): 12.54.4-prod.01  
-twitter-morphe-materialu (arm-v7a): 12.54.4-prod.01  
+youtube-morphe (arm64-v8a): 21.40.166  
+youtube-morphe (arm-v7a): 21.40.166  
+youtube-music-morphe (arm64-v8a): 9.40.51  
+youtube-music-morphe (arm-v7a): 9.40.51  
+youtube-morphe-exp (arm64-v8a): 21.51.370  
+youtube-morphe-exp (arm-v7a): 21.51.370  
+youtube-music-morphe-exp (arm64-v8a): 9.51.51  
+youtube-music-morphe-exp (arm-v7a): 9.51.51  
+reddit-morphe-exp (arm64-v8a): 2026.52.0  
+reddit-morphe-exp (arm-v7a): 2026.52.0  
+reddit-morphe (arm64-v8a): 2026.40.0  
+reddit-morphe (arm-v7a): 2026.40.0  
 
 **Notes:**  
 • Install [MicroG-RE](https://github.com/MorpheApp/MicroG-RE/releases/latest) or [MicroG](https://github.com/ReVanced/GmsCore/releases/latest), required for Google APKs.  
@@ -10,5 +18,5 @@ twitter-morphe-materialu (arm-v7a): 12.54.4-prod.01
 [GitHub](https://github.com/nullcpy/rvb) | [Group](https://t.me/rvb27) | [Donate](https://fahim-ahmed05.github.io/donate) | [Website](https://nullcpy.github.io)
   
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: crimera/patches-3.14.0-dev.4.mpp  
-[Changelog](https://github.com/crimera/piko/releases/tag/v3.14.0-dev.4)  
+Patches: MorpheApp/patches-2.9.0-dev.9.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9)  
