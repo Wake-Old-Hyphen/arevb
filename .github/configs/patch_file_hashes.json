@@ -86,7 +86,7 @@
   "crimera/piko": {
     "dev": {
       "com.instagram.android": "814973988f73949077141edd97d02b12",
-      "com.twitter.android": "a70bf7818c46260d5994fb2cf0aaa791",
+      "com.twitter.android": "e526303656feed5e649ae384e3c07b82",
       "shared": "a492be015af9043b52af207b8ddb74e0"
     },
     "stable": {
@@ -203,8 +203,8 @@
   "imxeren/mix-patches": {
     "dev": {},
     "stable": {
-      "shared": "b7dd0b466da834b6282bfe7a0857d790",
-      "tv.trakt.trakt": "b7852c536be81c67acdefbcb711a3e10"
+      "shared": "ce74fe8942ab5acd25d2d15e4d807e92",
+      "tv.trakt.trakt": "fa04b0fd0cb0be98010e3bed40a184e7"
     }
   },
   "instafel/pc-rel": {
