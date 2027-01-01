@@ -4,12 +4,12 @@
     "stable": {
       "com.amazon.amazonvideo.livingroom": "f68058a53847db5aaa1d475f034641b2",
       "com.disney.disneyplus": "4a552d628e60a6b17f8005100268fcab",
-      "com.netflix.ninja": "a7f66397ae05f728516b359b50932060",
+      "com.netflix.ninja": "4212a1cd8f905474b8253d37d4c7d5b6",
       "com.peacocktv.peacockandroid": "4b451f61f738eda08d74af9c644eadf3",
       "com.tubitv": "c94b40f52df729155100cfe3f14938a5",
       "com.univision.prendetv": "709c9f7d3dce9242c350c8fa37599181",
       "com.wbd.hbomax": "89f58a5c242f5caea2b53b7caa1a14e1",
-      "shared": "16162318b901a08cd8ee2987c185ea93",
+      "shared": "e2e8431ca3706272b4f9008fb84d3c0b",
       "tv.pluto.android": "30d24c551f663bdaff016de79fb656c3"
     }
   },
@@ -217,8 +217,8 @@
       "shared": "b1af812ac126443b8dc6423956349d43"
     },
     "stable": {
-      "com.google.android.inputmethod.latin": "a3e35919a8b47fd031a9507da8118a2c",
-      "shared": "c3118fbaa00058c86415fb0220069566"
+      "com.google.android.inputmethod.latin": "f07c2d61a473021dc499230bd6db61a5",
+      "shared": "962300a87b9ed83e425e34f22307cd03"
     }
   },
   "jkennethcarino/adobo": {
@@ -309,14 +309,14 @@
     },
     "stable": {
       "com.adobe.psmobile": "45f299fdddc4ece76b0113e294118ebc",
-      "com.google.android.apps.photos": "25c61f6f01034b3818f8f17fff1a41c4",
+      "com.google.android.apps.photos": "37a65cf870370685960f45198ccd4945",
       "com.google.android.apps.recorder": "5e4714c33dce6979169efa7267828af8",
       "com.microblink.photomath": "5fd01e779b37936df182198d6cb033b9",
       "com.microsoft.lens": "dcb422669335ca81b2b033885f4c3c56",
       "com.strava": "064fcb1ca3b4702d13bb536e1d7d87d0",
       "com.viber.voip": "6387d4f30fe96bbdb6b08be24c0058ba",
       "jp.pxv.android": "6186ecc672574ea19e364a0dcc92da55",
-      "shared": "5bd32538016c586bd6ff2e59c4521725"
+      "shared": "e92e3e868ee3a1a0ddd7f6ebb9f08fe6"
     }
   },
   "rushiranpise/morphe-patches": {
