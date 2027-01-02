@@ -213,8 +213,8 @@
   },
   "jasonwu1994/gboard-patches": {
     "dev": {
-      "com.google.android.inputmethod.latin": "3c119a6087bf8436b6f9e9724ce56546",
-      "shared": "b1af812ac126443b8dc6423956349d43"
+      "com.google.android.inputmethod.latin": "7d227845918a1547520e357a9f36074f",
+      "shared": "5b3af3d55b30670f7ae9a290c5568994"
     },
     "stable": {
       "com.google.android.inputmethod.latin": "f07c2d61a473021dc499230bd6db61a5",
